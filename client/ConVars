@@ -1,0 +1,5826 @@
+[
+    ConVar {
+        name: "ag2_preserve_params_on_reload",
+        description: Some(
+            "When an animgraph is reloaded, should the underlying system restore all params?",
+        ),
+        flags: None,
+        rva: 0x2531F40,
+    },
+    ConVar {
+        name: "ag2_use_networked_serialization_context_demo",
+        description: Some(
+            "Use networked compatibility serialization context in demo playback.",
+        ),
+        flags: None,
+        rva: 0x2531F60,
+    },
+    ConVar {
+        name: "ag2_use_networked_serialization_context_game",
+        description: Some(
+            "Use networked compatibility serialization context in games.",
+        ),
+        flags: None,
+        rva: 0x2531F50,
+    },
+    ConVar {
+        name: "ai_disabled",
+        description: None,
+        flags: None,
+        rva: 0x2377310,
+    },
+    ConVar {
+        name: "ai_sequence_debug",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531FA8,
+    },
+    ConVar {
+        name: "always_perform_full_spatial_partition_update",
+        description: None,
+        flags: None,
+        rva: 0x255A890,
+    },
+    ConVar {
+        name: "ammo_338mag_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB50,
+    },
+    ConVar {
+        name: "ammo_357sig_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB90,
+    },
+    ConVar {
+        name: "ammo_357sig_min_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEBC0,
+    },
+    ConVar {
+        name: "ammo_357sig_p250_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEBA0,
+    },
+    ConVar {
+        name: "ammo_357sig_small_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEBB0,
+    },
+    ConVar {
+        name: "ammo_45acp_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB80,
+    },
+    ConVar {
+        name: "ammo_50AE_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB00,
+    },
+    ConVar {
+        name: "ammo_556mm_box_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB40,
+    },
+    ConVar {
+        name: "ammo_556mm_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB20,
+    },
+    ConVar {
+        name: "ammo_556mm_small_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB30,
+    },
+    ConVar {
+        name: "ammo_57mm_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEBD0,
+    },
+    ConVar {
+        name: "ammo_762mm_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB10,
+    },
+    ConVar {
+        name: "ammo_9mm_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB60,
+    },
+    ConVar {
+        name: "ammo_buckshot_max",
+        description: None,
+        flags: None,
+        rva: 0x24AEB70,
+    },
+    ConVar {
+        name: "ammo_grenade_limit_default",
+        description: None,
+        flags: None,
+        rva: 0x24AEBE0,
+    },
+    ConVar {
+        name: "ammo_grenade_limit_flashbang",
+        description: None,
+        flags: None,
+        rva: 0x24AEBF0,
+    },
+    ConVar {
+        name: "ammo_item_limit_adrenaline",
+        description: None,
+        flags: None,
+        rva: 0x24AEC10,
+    },
+    ConVar {
+        name: "ammo_item_limit_healthshot",
+        description: None,
+        flags: None,
+        rva: 0x24AEC20,
+    },
+    ConVar {
+        name: "anim_disable",
+        description: None,
+        flags: None,
+        rva: 0x254FAE0,
+    },
+    ConVar {
+        name: "animated_material_attributes",
+        description: None,
+        flags: Cheat,
+        rva: 0x2531EA8,
+    },
+    ConVar {
+        name: "animgraph2_enable_parallel_update",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B3E68,
+    },
+    ConVar {
+        name: "animgraph2_serialize_pose_recipe_in_pre_pack_entities",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B3E78,
+    },
+    ConVar {
+        name: "animgraph_debug",
+        description: Some(
+            "Debug animation graph",
+        ),
+        flags: None,
+        rva: 0x2531F00,
+    },
+    ConVar {
+        name: "animgraph_debug_animevents",
+        description: Some(
+            "Print info about animevents emitted by AnimGraph",
+        ),
+        flags: None,
+        rva: 0x2531F20,
+    },
+    ConVar {
+        name: "animgraph_debug_show_unreferenced_params",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531D98,
+    },
+    ConVar {
+        name: "animgraph_debug_show_unreferenced_tags",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531DB8,
+    },
+    ConVar {
+        name: "animgraph_debug_tags",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531D78,
+    },
+    ConVar {
+        name: "animgraph_debug_variables",
+        description: Some(
+            "Turn on to see animgraph variable changes for entities passing animgraph_debug_filterent.",
+        ),
+        flags: Replicated,
+        rva: 0x2531E50,
+    },
+    ConVar {
+        name: "animgraph_debug_variables_ignore_missing",
+        description: Some(
+            "If set, animgraph_debug_variables won't show debug for warnings about sets to missing variables.",
+        ),
+        flags: Replicated,
+        rva: 0x2531E60,
+    },
+    ConVar {
+        name: "animgraph_debug_variables_ignore_nonchanges",
+        description: Some(
+            "If set, animgraph_debug_variables won't show debug for variable sets that don't change the value.",
+        ),
+        flags: Replicated,
+        rva: 0x2531E70,
+    },
+    ConVar {
+        name: "animgraph_draw_traces",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B3ED8,
+    },
+    ConVar {
+        name: "animgraph_enable",
+        description: Some(
+            "Enable animation graph",
+        ),
+        flags: None,
+        rva: 0x2531EE0,
+    },
+    ConVar {
+        name: "animgraph_footstep_node_supresses_events",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531DE8,
+    },
+    ConVar {
+        name: "animgraph_network_enable",
+        description: Some(
+            "Enable animation graph networking. The setting is only read at graph creation time; to use please set on the command line.",
+        ),
+        flags: None,
+        rva: 0x2531EF0,
+    },
+    ConVar {
+        name: "animgraph_slope_draw_raycasts",
+        description: None,
+        flags: None,
+        rva: 0x23B3EB8,
+    },
+    ConVar {
+        name: "animgraph_slope_enable",
+        description: None,
+        flags: None,
+        rva: 0x2531D48,
+    },
+    ConVar {
+        name: "animgraph_trace_ignore_prop_physics",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B3EE8,
+    },
+    ConVar {
+        name: "animgraph_trace_static_only",
+        description: None,
+        flags: None,
+        rva: 0x23B3EC8,
+    },
+    ConVar {
+        name: "annotation_auto_load",
+        description: None,
+        flags: None,
+        rva: 0x256A1D8,
+    },
+    ConVar {
+        name: "bot_mimic_spec_buttons",
+        description: Some(
+            "+attack, +jump etc are used for spectator control instead of being passed on to spectated bot",
+        ),
+        flags: Cheat,
+        rva: 0x254A290,
+    },
+    ConVar {
+        name: "buildcubemaps_renderdoc_capture",
+        description: Some(
+            "Capture a specific cubemap with RenderDoc during buildcubemaps.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2377650,
+    },
+    ConVar {
+        name: "c_thirdpersonshoulder",
+        description: None,
+        flags: Archive,
+        rva: 0x2559158,
+    },
+    ConVar {
+        name: "cam_collision",
+        description: Some(
+            "When in thirdperson and cam_collision is set to 1, an attempt is made to keep the camera from passing though walls.",
+        ),
+        flags: Archive,
+        rva: 0x25590B8,
+    },
+    ConVar {
+        name: "cam_showangles",
+        description: Some(
+            "When in thirdperson, print viewangles/idealangles/cameraoffsets to the console.",
+        ),
+        flags: Cheat,
+        rva: 0x25590C8,
+    },
+    ConVar {
+        name: "cam_snapto",
+        description: None,
+        flags: Archive,
+        rva: 0x2559058,
+    },
+    ConVar {
+        name: "camera_datadriven_debug",
+        description: None,
+        flags: None,
+        rva: 0x25F1418,
+    },
+    ConVar {
+        name: "camera_path_edit_mode",
+        description: None,
+        flags: None,
+        rva: 0x25246F8,
+    },
+    ConVar {
+        name: "cash_player_bomb_defused",
+        description: None,
+        flags: None,
+        rva: 0x24B5CF0,
+    },
+    ConVar {
+        name: "cash_player_bomb_planted",
+        description: None,
+        flags: None,
+        rva: 0x24B5CE0,
+    },
+    ConVar {
+        name: "cash_player_damage_hostage",
+        description: None,
+        flags: None,
+        rva: 0x24B5D20,
+    },
+    ConVar {
+        name: "cash_player_drop_on_death_stack_value",
+        description: None,
+        flags: None,
+        rva: 0x24B5D80,
+    },
+    ConVar {
+        name: "cash_player_interact_with_hostage",
+        description: None,
+        flags: None,
+        rva: 0x24B5D10,
+    },
+    ConVar {
+        name: "cash_player_killed_enemy_default",
+        description: None,
+        flags: None,
+        rva: 0x24B5CD0,
+    },
+    ConVar {
+        name: "cash_player_killed_hostage",
+        description: None,
+        flags: None,
+        rva: 0x24B5D30,
+    },
+    ConVar {
+        name: "cash_player_killed_teammate",
+        description: None,
+        flags: None,
+        rva: 0x24B5CB0,
+    },
+    ConVar {
+        name: "cash_player_rescued_hostage",
+        description: None,
+        flags: None,
+        rva: 0x24B5D00,
+    },
+    ConVar {
+        name: "cash_team_elimination_bomb_map",
+        description: None,
+        flags: None,
+        rva: 0x24B5BE0,
+    },
+    ConVar {
+        name: "cash_team_elimination_hostage_map_ct",
+        description: None,
+        flags: None,
+        rva: 0x24B5BD0,
+    },
+    ConVar {
+        name: "cash_team_elimination_hostage_map_t",
+        description: None,
+        flags: None,
+        rva: 0x24B5BC0,
+    },
+    ConVar {
+        name: "cash_team_hostage_interaction",
+        description: None,
+        flags: None,
+        rva: 0x24B5C90,
+    },
+    ConVar {
+        name: "cash_team_loser_bonus",
+        description: None,
+        flags: None,
+        rva: 0x24B5C30,
+    },
+    ConVar {
+        name: "cash_team_loser_bonus_consecutive_rounds",
+        description: None,
+        flags: None,
+        rva: 0x24B5C40,
+    },
+    ConVar {
+        name: "cash_team_per_dead_enemy",
+        description: None,
+        flags: None,
+        rva: 0x24B5D60,
+    },
+    ConVar {
+        name: "cash_team_planted_bomb_but_defused",
+        description: None,
+        flags: None,
+        rva: 0x24B5C80,
+    },
+    ConVar {
+        name: "cash_team_terrorist_win_bomb",
+        description: None,
+        flags: None,
+        rva: 0x24B5BB0,
+    },
+    ConVar {
+        name: "cash_team_win_by_defusing_bomb",
+        description: None,
+        flags: None,
+        rva: 0x24B5C10,
+    },
+    ConVar {
+        name: "cash_team_win_by_hostage_rescue",
+        description: None,
+        flags: None,
+        rva: 0x24B5C20,
+    },
+    ConVar {
+        name: "cash_team_win_by_time_running_out_bomb",
+        description: None,
+        flags: None,
+        rva: 0x24B5C00,
+    },
+    ConVar {
+        name: "cash_team_win_by_time_running_out_hostage",
+        description: None,
+        flags: None,
+        rva: 0x24B5BF0,
+    },
+    ConVar {
+        name: "cc_spectator_only",
+        description: None,
+        flags: Archive,
+        rva: 0x2568BC0,
+    },
+    ConVar {
+        name: "cc_subtitles",
+        description: Some(
+            "If set, don't show sound effect captions, just voice overs (i.e., won't help hearing impaired players).",
+        ),
+        flags: Archive,
+        rva: 0x2568B20,
+    },
+    ConVar {
+        name: "cc_vr_caption_speed",
+        description: Some(
+            "0 = slow, 1 = medium (default), 2 = fast",
+        ),
+        flags: Archive,
+        rva: 0x2568BB0,
+    },
+    ConVar {
+        name: "cc_vr_font_size",
+        description: Some(
+            "0 = small, 1 = med (default), 2 = large",
+        ),
+        flags: Archive,
+        rva: 0x2568BA0,
+    },
+    ConVar {
+        name: "cc_vr_width",
+        description: Some(
+            "0 = narrow, 1 = med (default), 2 = wide",
+        ),
+        flags: Archive,
+        rva: 0x2568BD0,
+    },
+    ConVar {
+        name: "character_patches",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x256A4B0,
+    },
+    ConVar {
+        name: "cl_access_all_missions",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25D42D8,
+    },
+    ConVar {
+        name: "cl_allow_animated_avatars",
+        description: Some(
+            "Whether or not to allow animated avatars",
+        ),
+        flags: None,
+        rva: 0x25C1948,
+    },
+    ConVar {
+        name: "cl_allow_multi_input_binds",
+        description: None,
+        flags: None,
+        rva: 0x2575198,
+    },
+    ConVar {
+        name: "cl_async_client_shatter",
+        description: Some(
+            "spawn client glass shards asynchronously during demos or when remotely connected.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x255ADB0,
+    },
+    ConVar {
+        name: "cl_async_restore_server_authoritative_state",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x2558530,
+    },
+    ConVar {
+        name: "cl_autohelp",
+        description: Some(
+            "Auto-help",
+        ),
+        flags: None,
+        rva: 0x24B5BA0,
+    },
+    ConVar {
+        name: "cl_batch_entity_list_ops_during_latch",
+        description: Some(
+            "Batch entity list adds / removes while latching interpolated variables to avoid mutex contention.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2553038,
+    },
+    ConVar {
+        name: "cl_bone_cache_optimization",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x254FB10,
+    },
+    ConVar {
+        name: "cl_borrow_music_from_player_slot",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x256A640,
+    },
+    ConVar {
+        name: "cl_buymenu_ct_nextround_high",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25C1A28,
+    },
+    ConVar {
+        name: "cl_buymenu_ct_nextround_low",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25C1A38,
+    },
+    ConVar {
+        name: "cl_buymenu_t_nextround_high",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25C1A48,
+    },
+    ConVar {
+        name: "cl_buymenu_t_nextround_low",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25C1A58,
+    },
+    ConVar {
+        name: "cl_buywheel_nonumberpurchasing",
+        description: Some(
+            "Set non-zero to prevent buy wheel from purchasing via number keys",
+        ),
+        flags: None,
+        rva: 0x25C1A08,
+    },
+    ConVar {
+        name: "cl_clutch_mode",
+        description: Some(
+            "Silence voice and other distracting sounds until the end of round or next death.",
+        ),
+        flags: None,
+        rva: 0x25B7DD0,
+    },
+    ConVar {
+        name: "cl_crosshair_drawoutline",
+        description: Some(
+            "Draw a black outline around the crosshair for better visibility. 0 = No outline, 1 = Full outline, 2 = Half outline",
+        ),
+        flags: None,
+        rva: 0x25C1708,
+    },
+    ConVar {
+        name: "cl_crosshair_dynamic_spread_limit",
+        description: Some(
+            "The additional distance the dynamic elements are allowed to spread out to from the baseline of 128 pixels.",
+        ),
+        flags: None,
+        rva: 0x25C1758,
+    },
+    ConVar {
+        name: "cl_crosshair_friendly_warning",
+        description: Some(
+            "0: off, 1: on",
+        ),
+        flags: None,
+        rva: 0x25C1828,
+    },
+    ConVar {
+        name: "cl_crosshair_gap",
+        description: Some(
+            "Offset added to the gap between the crosshair center and the bars.",
+        ),
+        flags: None,
+        rva: 0x25C1728,
+    },
+    ConVar {
+        name: "cl_crosshair_length",
+        description: Some(
+            "Length of each crosshair bar, scaled with screen resolution",
+        ),
+        flags: None,
+        rva: 0x25C1738,
+    },
+    ConVar {
+        name: "cl_crosshair_recoil",
+        description: Some(
+            "Crosshair follows the weapon's predicted recoil (aim punch)",
+        ),
+        flags: None,
+        rva: 0x25C16E8,
+    },
+    ConVar {
+        name: "cl_crosshair_screen_height",
+        description: Some(
+            "The res at which the user authored their size settings at - changes whenever a size setting is updated",
+        ),
+        flags: None,
+        rva: 0x25C1688,
+    },
+    ConVar {
+        name: "cl_crosshair_sniper_width",
+        description: Some(
+            "If >1 sniper scope cross lines gain extra width (1 for single-pixel hairline)",
+        ),
+        flags: None,
+        rva: 0x256A5F0,
+    },
+    ConVar {
+        name: "cl_crosshair_t",
+        description: Some(
+            "T-style crosshair: hide the top bar",
+        ),
+        flags: None,
+        rva: 0x25C1718,
+    },
+    ConVar {
+        name: "cl_crosshair_thickness",
+        description: Some(
+            "Thickness of the crosshair bars and circle, scaled with screen resolution (minimum 1 pixel)",
+        ),
+        flags: None,
+        rva: 0x25C1748,
+    },
+    ConVar {
+        name: "cl_crosshairalpha",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25C1878,
+    },
+    ConVar {
+        name: "cl_crosshaircolor_a",
+        description: Some(
+            "Crosshair opacity. 0 = fully transparent, 255 = fully opaque",
+        ),
+        flags: None,
+        rva: 0x25C1798,
+    },
+    ConVar {
+        name: "cl_crosshaircolor_g",
+        description: Some(
+            "Crosshair color, green component",
+        ),
+        flags: None,
+        rva: 0x25C1778,
+    },
+    ConVar {
+        name: "cl_crosshairdot",
+        description: Some(
+            "Draw a dot at the center of the crosshair",
+        ),
+        flags: None,
+        rva: 0x25C16F8,
+    },
+    ConVar {
+        name: "cl_crosshairoutline_a",
+        description: Some(
+            "Crosshair outline opacity. 0 = fully transparent, 255 = fully opaque",
+        ),
+        flags: None,
+        rva: 0x25C17D8,
+    },
+    ConVar {
+        name: "cl_crosshairstyle",
+        description: Some(
+            "Crosshair style. 0 = Dynamic Cross, 1 = Dynamic Circle, 2 = Dynamic Cross (Legacy), 3 = Static Circle, 4 = Static Cross, 5 = Static Cross (Shot Feedback), 6 = Dot Only, 7 = Dynamic Quad, 8 = Static Square, 9 = Static Quad.",
+        ),
+        flags: None,
+        rva: 0x25C16D8,
+    },
+    ConVar {
+        name: "cl_csgo_shoot_debugvis_rdp_text_l",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x2574508,
+    },
+    ConVar {
+        name: "cl_csgo_shoot_debugvis_rdp_text_x",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25744F8,
+    },
+    ConVar {
+        name: "cl_csgo_shoot_debugvis_show_los",
+        description: Some(
+            "Show line of last shot.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2574518,
+    },
+    ConVar {
+        name: "cl_csgo_shoot_debugvis_show_rdp",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25744E8,
+    },
+    ConVar {
+        name: "cl_csgo_shoot_trim_input_frames",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x2574538,
+    },
+    ConVar {
+        name: "cl_deathcampanel_position_dynamic",
+        description: Some(
+            "Turn on/off deathcam's kill panel dynamic Y movement",
+        ),
+        flags: Archive,
+        rva: 0x25CF480,
+    },
+    ConVar {
+        name: "cl_debounce_zoom",
+        description: Some(
+            "Whether or not to disable holding secondary fire to cycle zoom levels",
+        ),
+        flags: None,
+        rva: 0x24C2E30,
+    },
+    ConVar {
+        name: "cl_debug_precipitation_surface_graph",
+        description: Some(
+            "When true, use the surface graph to pass in positions for rainfall.\n",
+        ),
+        flags: None,
+        rva: 0x2569330,
+    },
+    ConVar {
+        name: "cl_debug_round_stat_submission",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x2574320,
+    },
+    ConVar {
+        name: "cl_debugviewangle",
+        description: Some(
+            "Plots view angles yaw at various stages of the frame/tick in Tracy.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2558D18,
+    },
+    ConVar {
+        name: "cl_demo_freecam",
+        description: Some(
+            "During demo playback, roaming spectator movement runs on real time so it works while paused and at any playback rate.",
+        ),
+        flags: None,
+        rva: 0x25BE658,
+    },
+    ConVar {
+        name: "cl_demo_predict",
+        description: Some(
+            "Enable 'TrueView' when watching a demo, which attempts to recreate the client's experience more accurately.  0=disable, 1=only if demo version match, 2=always",
+        ),
+        flags: None,
+        rva: 0x255EBF0,
+    },
+    ConVar {
+        name: "cl_disable_deathcam_audio_mix_fade_out",
+        description: Some(
+            "When set to true, disables audio being silenced while the death cam fades out.",
+        ),
+        flags: None,
+        rva: 0x2572260,
+    },
+    ConVar {
+        name: "cl_disable_postprocessing",
+        description: None,
+        flags: Cheat,
+        rva: 0x2572240,
+    },
+    ConVar {
+        name: "cl_disable_ragdolls",
+        description: None,
+        flags: Cheat,
+        rva: 0x2531E40,
+    },
+    ConVar {
+        name: "cl_disable_round_end_report",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25D0518,
+    },
+    ConVar {
+        name: "cl_display_flashbang_values",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x256A600,
+    },
+    ConVar {
+        name: "cl_display_game_events",
+        description: None,
+        flags: Cheat,
+        rva: 0x2543FB8,
+    },
+    ConVar {
+        name: "cl_display_player_visibilty",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x256A4A0,
+    },
+    ConVar {
+        name: "cl_dm_buyrandomweapons",
+        description: Some(
+            "Player will automatically receive a random weapon on spawn in deathmatch if this is set to 1 (otherwise, they will receive the last weapon)",
+        ),
+        flags: None,
+        rva: 0x256A400,
+    },
+    ConVar {
+        name: "cl_draw_only_deathnotices",
+        description: Some(
+            "For drawing only the crosshair and death notices (used for moviemaking)",
+        ),
+        flags: None,
+        rva: 0x2571FB8,
+    },
+    ConVar {
+        name: "cl_draw_simulating_entities",
+        description: None,
+        flags: Cheat,
+        rva: 0x2553058,
+    },
+    ConVar {
+        name: "cl_drawhud",
+        description: Some(
+            "Enable the rendering of the hud",
+        ),
+        flags: Cheat,
+        rva: 0x255A778,
+    },
+    ConVar {
+        name: "cl_drawhud_specvote",
+        description: Some(
+            "1: default; 0: disables vote UI for spectators",
+        ),
+        flags: None,
+        rva: 0x25D0470,
+    },
+    ConVar {
+        name: "cl_embedded_stream_audio_volume_xmaster",
+        description: Some(
+            "Whether embedded stream audio volume gets multiplied by master volume",
+        ),
+        flags: None,
+        rva: 0x25D4178,
+    },
+    ConVar {
+        name: "cl_enable_party_voice",
+        description: None,
+        flags: None,
+        rva: 0x25E5FE8,
+    },
+    ConVar {
+        name: "cl_ent_joint_lines",
+        description: Some(
+            "Draw a line between a rendered joint and its parent.",
+        ),
+        flags: Cheat,
+        rva: 0x253CC08,
+    },
+    ConVar {
+        name: "cl_ent_joint_names",
+        description: Some(
+            "Draw the name of a rendered joint.",
+        ),
+        flags: Cheat,
+        rva: 0x253CBF8,
+    },
+    ConVar {
+        name: "cl_ent_show_contexts",
+        description: Some(
+            "Show entity contexts in ent_text display",
+        ),
+        flags: Cheat,
+        rva: 0x2377380,
+    },
+    ConVar {
+        name: "cl_ent_showonlyhitbox",
+        description: None,
+        flags: Cheat,
+        rva: 0x254FBE0,
+    },
+    ConVar {
+        name: "cl_ent_text_flags_active",
+        description: None,
+        flags: None,
+        rva: 0x23773B0,
+    },
+    ConVar {
+        name: "cl_ent_text_no_name_really_i_mean_it",
+        description: None,
+        flags: Cheat,
+        rva: 0x2377370,
+    },
+    ConVar {
+        name: "cl_extrapolate",
+        description: Some(
+            "Enable/disable extrapolation if interpolation history runs out.",
+        ),
+        flags: Cheat,
+        rva: 0x2552FF8,
+    },
+    ConVar {
+        name: "cl_fake_timeout",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25CF5D8,
+    },
+    ConVar {
+        name: "cl_firstperson_legs_aoproxy",
+        description: None,
+        flags: ClientDll,
+        rva: 0x256A430,
+    },
+    ConVar {
+        name: "cl_force_spec_hud_color_to_team",
+        description: Some(
+            "Spec hud color setting is always team/teammate",
+        ),
+        flags: Archive,
+        rva: 0x25CF2D8,
+    },
+    ConVar {
+        name: "cl_frametime_summary_report_detailed",
+        description: Some(
+            "When a perf report is dumped at the end of the session, should it be detailed?",
+        ),
+        flags: None,
+        rva: 0x255B320,
+    },
+    ConVar {
+        name: "cl_graphics_driver_warning_dont_show_again",
+        description: Some(
+            "Graphics driver recommendation (NVIDIA 581.80 / AMD 23.11.1)",
+        ),
+        flags: None,
+        rva: 0x25D41E8,
+    },
+    ConVar {
+        name: "cl_grenadecrosshair_decoy",
+        description: Some(
+            "Is the grenade crosshair enabled",
+        ),
+        flags: None,
+        rva: 0x24C0528,
+    },
+    ConVar {
+        name: "cl_grenadecrosshair_explosive",
+        description: Some(
+            "Is the grenade crosshair enabled",
+        ),
+        flags: None,
+        rva: 0x24C0518,
+    },
+    ConVar {
+        name: "cl_grenadecrosshair_fire",
+        description: Some(
+            "Is the grenade crosshair enabled",
+        ),
+        flags: None,
+        rva: 0x24C04E8,
+    },
+    ConVar {
+        name: "cl_grenadecrosshair_flash",
+        description: Some(
+            "Is the grenade crosshair enabled",
+        ),
+        flags: None,
+        rva: 0x24C0508,
+    },
+    ConVar {
+        name: "cl_grenadecrosshair_keepusercrosshair",
+        description: Some(
+            "Keep drawing the user's crosshair while the grenade throw crosshair is shown",
+        ),
+        flags: None,
+        rva: 0x25C1698,
+    },
+    ConVar {
+        name: "cl_grenadecrosshair_smoke",
+        description: Some(
+            "Is the grenade crosshair enabled",
+        ),
+        flags: None,
+        rva: 0x24C04F8,
+    },
+    ConVar {
+        name: "cl_grenadecrosshair_ticklabels",
+        description: Some(
+            "Draw labels on grenade throw crosshair ticks",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25C16B8,
+    },
+    ConVar {
+        name: "cl_http_log_enable",
+        description: Some(
+            "Allows sending HTTP log from client main menu.",
+        ),
+        flags: None,
+        rva: 0x25B7E50,
+    },
+    ConVar {
+        name: "cl_hud_radar_blur_background",
+        description: Some(
+            "Blurs the radar background.",
+        ),
+        flags: None,
+        rva: 0x256A6E0,
+    },
+    ConVar {
+        name: "cl_hud_radar_map_additive",
+        description: Some(
+            "Blend Hud radar map additively on top of background.",
+        ),
+        flags: None,
+        rva: 0x256A6D0,
+    },
+    ConVar {
+        name: "cl_hud_telemetry_frametime_show",
+        description: Some(
+            "Show frame time (FPS) in the HUD.  0=never, 1=only if poor, 2=always",
+        ),
+        flags: None,
+        rva: 0x25EF2B0,
+    },
+    ConVar {
+        name: "cl_hud_telemetry_net_misdelivery_show",
+        description: Some(
+            "Show percentage of user commands & server snapshots that are missed due to network conditions.  0=never, 1=only in poor conditions, 2=always",
+        ),
+        flags: None,
+        rva: 0x25EF2F0,
+    },
+    ConVar {
+        name: "cl_hud_telemetry_ping_show",
+        description: Some(
+            "Show ping in the HUD.  0=never, 1=only in poor conditions, 2=always",
+        ),
+        flags: None,
+        rva: 0x25EF2D0,
+    },
+    ConVar {
+        name: "cl_import_csgo_config",
+        description: None,
+        flags: None,
+        rva: 0x25742D0,
+    },
+    ConVar {
+        name: "cl_inferno_bodyburn",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x256A410,
+    },
+    ConVar {
+        name: "cl_instant_death_anim",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x2572250,
+    },
+    ConVar {
+        name: "cl_interp_ag2_for_non_ag2_entities",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x254FB20,
+    },
+    ConVar {
+        name: "cl_interp_hermite",
+        description: Some(
+            "Set to zero do disable hermite interpolation.",
+        ),
+        flags: Cheat,
+        rva: 0x25533B8,
+    },
+    ConVar {
+        name: "cl_interpolate",
+        description: None,
+        flags: None,
+        rva: 0x25533A8,
+    },
+    ConVar {
+        name: "cl_interpolate",
+        description: None,
+        flags: None,
+        rva: 0x2574558,
+    },
+    ConVar {
+        name: "cl_interpolate_report",
+        description: Some(
+            "Enable to show interpolation profile timing\n",
+        ),
+        flags: Archive,
+        rva: 0x2553398,
+    },
+    ConVar {
+        name: "cl_inventory_debug_tooltip",
+        description: None,
+        flags: None,
+        rva: 0x25D42A8,
+    },
+    ConVar {
+        name: "cl_inventory_radial_immediate_select",
+        description: Some(
+            "In inventory selection radials. Select weapons the moment the cursor highlights them. Otherwise, only select the selected item on exit.",
+        ),
+        flags: None,
+        rva: 0x25C2968,
+    },
+    ConVar {
+        name: "cl_inventory_radial_tap_to_cycle",
+        description: Some(
+            "In inventory selection radials. Select weapons the moment the cursor highlights them. Otherwise, only select the selected item on exit.",
+        ),
+        flags: None,
+        rva: 0x25C2978,
+    },
+    ConVar {
+        name: "cl_invites_only_friends",
+        description: Some(
+            "If turned on, will ignore in-game invites from recent teammates or other non-friends",
+        ),
+        flags: None,
+        rva: 0x25E5FA0,
+    },
+    ConVar {
+        name: "cl_invites_only_mainmenu",
+        description: Some(
+            "If turned on, will ignore all invites when user is playing a match",
+        ),
+        flags: None,
+        rva: 0x25E5FB0,
+    },
+    ConVar {
+        name: "cl_ironsight_usecrosshaircolor",
+        description: Some(
+            "Should the scope dot match the user's crosshair color",
+        ),
+        flags: None,
+        rva: 0x25C1888,
+    },
+    ConVar {
+        name: "cl_itemimages_dynamically_generated",
+        description: Some(
+            "2: use render-targets; 0: disk assets only",
+        ),
+        flags: None,
+        rva: 0x25C29A8,
+    },
+    ConVar {
+        name: "cl_lagcompensation_test_auto_target",
+        description: Some(
+            "Auto-pick value of cl_lagcompensation_test_target.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25B7CC8,
+    },
+    ConVar {
+        name: "cl_lagcompensation_test_target",
+        description: Some(
+            "Player whose head is tracked to test lag compensation.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25B7CB8,
+    },
+    ConVar {
+        name: "cl_latch_report",
+        description: Some(
+            "Enable to output stats about latching",
+        ),
+        flags: Archive,
+        rva: 0x2553388,
+    },
+    ConVar {
+        name: "cl_lightquery_debug",
+        description: None,
+        flags: Cheat,
+        rva: 0x23B4638,
+    },
+    ConVar {
+        name: "cl_lock_camera",
+        description: None,
+        flags: Cheat,
+        rva: 0x255A7B8,
+    },
+    ConVar {
+        name: "cl_low_latency_vsync_recommendation_dont_show_again",
+        description: None,
+        flags: None,
+        rva: 0x25D4218,
+    },
+    ConVar {
+        name: "cl_mute_enemy_team",
+        description: Some(
+            "Block all communication from players on the enemy team.",
+        ),
+        flags: Archive,
+        rva: 0x25B7DE8,
+    },
+    ConVar {
+        name: "cl_mute_player_after_reporting_abuse",
+        description: Some(
+            "Mute players reported for abuse automatically.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25D4228,
+    },
+    ConVar {
+        name: "cl_net_buffer_ticks_use_interp",
+        description: Some(
+            "If false, we smooth over packet loss by adjusting the clock synchronization to buffer packets.  If true, we process packets immediately and use cl_interp to delay their effects",
+        ),
+        flags: None,
+        rva: 0x25E6710,
+    },
+    ConVar {
+        name: "cl_obs_interp_enable",
+        description: Some(
+            "Enables interpolation between observer targets",
+        ),
+        flags: Archive,
+        rva: 0x2524928,
+    },
+    ConVar {
+        name: "cl_observed_bot_crosshair",
+        description: Some(
+            "Crosshair shown when observing a bot. 0 = show your crosshair, 1 = show your crosshair only when the bot can be taken over (otherwise default), 2 = always show the default crosshair",
+        ),
+        flags: None,
+        rva: 0x25C1838,
+    },
+    ConVar {
+        name: "cl_pdump",
+        description: Some(
+            "Dump info about this entity to screen.",
+        ),
+        flags: Cheat,
+        rva: 0x255EB90,
+    },
+    ConVar {
+        name: "cl_phys_assume_fixed_tick_interval",
+        description: Some(
+            "If true, we assume the client uses a fixed tickrate like the server (which may not always be true). If false, we recalculate the number of physics substeps in each client tick based on the actual elapsed time in the tick.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x23B6098,
+    },
+    ConVar {
+        name: "cl_phys_debug_callback_entities",
+        description: Some(
+            "Print all entities that get touch callbacks. Each entity is printed only once.",
+        ),
+        flags: Cheat,
+        rva: 0x23B6358,
+    },
+    ConVar {
+        name: "cl_phys_enabled",
+        description: Some(
+            "Enable all physics simulation",
+        ),
+        flags: Cheat,
+        rva: 0x23B5FD8,
+    },
+    ConVar {
+        name: "cl_phys_networked_start_sleep",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x254FAF0,
+    },
+    ConVar {
+        name: "cl_phys_sleep_enable",
+        description: Some(
+            "Enable sleeping for dynamic physics bodies.",
+        ),
+        flags: Cheat,
+        rva: 0x23B5FF8,
+    },
+    ConVar {
+        name: "cl_phys_sound_disable_impact_sounds_under_hard_threshold",
+        description: Some(
+            "if true, impact sounds wont play if no soft impact sound is present and the impact is below the hard velocity threshold.",
+        ),
+        flags: Cheat,
+        rva: 0x23B6278,
+    },
+    ConVar {
+        name: "cl_player_ragdolls_collide",
+        description: None,
+        flags: None,
+        rva: 0x256A610,
+    },
+    ConVar {
+        name: "cl_player_visibility_show_stencil_proxy",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25B7C18,
+    },
+    ConVar {
+        name: "cl_player_visibility_stencil_proxy_type",
+        description: Some(
+            "0 - box, 1 - dodecahedron",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25B7C48,
+    },
+    ConVar {
+        name: "cl_playerslot_in_names",
+        description: Some(
+            "prepend controller playerslot to names for debugging",
+        ),
+        flags: None,
+        rva: 0x252EAC0,
+    },
+    ConVar {
+        name: "cl_pred_always_latch",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x255EBD0,
+    },
+    ConVar {
+        name: "cl_pred_checkstuck",
+        description: Some(
+            "Perform the additional 'stuck' traces on the client side during prediction.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x252B810,
+    },
+    ConVar {
+        name: "cl_pred_print_every_cmd",
+        description: Some(
+            "Print something every time we predict a command",
+        ),
+        flags: None,
+        rva: 0x255EBC0,
+    },
+    ConVar {
+        name: "cl_predict_body_shot_fx",
+        description: None,
+        flags: None,
+        rva: 0x2527318,
+    },
+    ConVar {
+        name: "cl_predict_head_shot_fx",
+        description: None,
+        flags: None,
+        rva: 0x2527328,
+    },
+    ConVar {
+        name: "cl_predict_kill_ragdolls",
+        description: None,
+        flags: None,
+        rva: 0x2527338,
+    },
+    ConVar {
+        name: "cl_prediction_savedata_postentitypacketreceived",
+        description: Some(
+            "Experimental optimization.  If you are reading this in 2026, please delete this convar.",
+        ),
+        flags: None,
+        rva: 0x2553078,
+    },
+    ConVar {
+        name: "cl_prefer_lefthanded",
+        description: Some(
+            "Left handed preference",
+        ),
+        flags: None,
+        rva: 0x256A3F0,
+    },
+    ConVar {
+        name: "cl_quickinventory_lastinv",
+        description: None,
+        flags: None,
+        rva: 0x25C2C18,
+    },
+    ConVar {
+        name: "cl_radar_always_centered",
+        description: Some(
+            "If set to 0, the radar is maximally used. Otherwise the player is always centered, even at map extents.",
+        ),
+        flags: None,
+        rva: 0x2572048,
+    },
+    ConVar {
+        name: "cl_radar_fast_transforms",
+        description: Some(
+            "Faster way of placing icons on the mini map.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2572078,
+    },
+    ConVar {
+        name: "cl_radar_rotate",
+        description: Some(
+            "1",
+        ),
+        flags: None,
+        rva: 0x2572008,
+    },
+    ConVar {
+        name: "cl_radar_scale_dynamic",
+        description: Some(
+            "Toggles between a radar that scales dynamically to encompass all the detected elements on the map.",
+        ),
+        flags: None,
+        rva: 0x2572038,
+    },
+    ConVar {
+        name: "cl_radar_show_all_players_when_spectating",
+        description: Some(
+            "Set all players visible on radar when spectating, regardless of whether they have been spotted.",
+        ),
+        flags: None,
+        rva: 0x2571FE8,
+    },
+    ConVar {
+        name: "cl_radar_square_always",
+        description: Some(
+            "If set, the radar will always be square.",
+        ),
+        flags: None,
+        rva: 0x2571FD8,
+    },
+    ConVar {
+        name: "cl_radar_square_when_spectating",
+        description: Some(
+            "If set, the radar will be square when spectating.",
+        ),
+        flags: None,
+        rva: 0x2571FF8,
+    },
+    ConVar {
+        name: "cl_radar_square_with_scoreboard",
+        description: Some(
+            "If set, the radar will toggle to square when the scoreboard is visible.",
+        ),
+        flags: None,
+        rva: 0x2571FC8,
+    },
+    ConVar {
+        name: "cl_radial_radio_tap_to_ping",
+        description: Some(
+            "When tapping the radial radio button, leave a ping if nothing is selected within the time in seconds set in cl_radial_menu_tap_duration",
+        ),
+        flags: None,
+        rva: 0x25C2E38,
+    },
+    ConVar {
+        name: "cl_radial_radio_version_reset",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25C2E28,
+    },
+    ConVar {
+        name: "cl_ragdoll_limit",
+        description: Some(
+            "Maximum number of ragdolls to show (-1 disables limit)",
+        ),
+        flags: Archive,
+        rva: 0x255ED48,
+    },
+    ConVar {
+        name: "cl_ragdoll_lru_debug",
+        description: None,
+        flags: None,
+        rva: 0x255ED28,
+    },
+    ConVar {
+        name: "cl_refresh_rate_recommendation_dont_show_again",
+        description: None,
+        flags: None,
+        rva: 0x25D4208,
+    },
+    ConVar {
+        name: "cl_sanitize_muted_players",
+        description: Some(
+            "Hide names and avatars of muted players.",
+        ),
+        flags: None,
+        rva: 0x2527058,
+    },
+    ConVar {
+        name: "cl_sanitize_player_names",
+        description: Some(
+            "Replace names of other players with something non-offensive.",
+        ),
+        flags: Archive,
+        rva: 0x2527048,
+    },
+    ConVar {
+        name: "cl_scoreboard_survivors_always_on",
+        description: None,
+        flags: None,
+        rva: 0x25C30A8,
+    },
+    ConVar {
+        name: "cl_scoreboard_toggle_enable",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x2574548,
+    },
+    ConVar {
+        name: "cl_server_graphic1_enable",
+        description: Some(
+            "When enabled, 360x60 (<16kb) image file will be displayed to on-server spectators.",
+        ),
+        flags: None,
+        rva: 0x25D44D0,
+    },
+    ConVar {
+        name: "cl_server_graphic2_enable",
+        description: Some(
+            "When enabled, 220x45 (<16kb) image file will be displayed to on-server spectators.",
+        ),
+        flags: None,
+        rva: 0x25D44E0,
+    },
+    ConVar {
+        name: "cl_show_camera_position",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x256A4E8,
+    },
+    ConVar {
+        name: "cl_show_clan_in_death_notice",
+        description: Some(
+            "Is set, the clan name will show next to player names in the death notices.",
+        ),
+        flags: None,
+        rva: 0x256A690,
+    },
+    ConVar {
+        name: "cl_show_equipped_character_for_player_avatars",
+        description: None,
+        flags: Archive,
+        rva: 0x25C1938,
+    },
+    ConVar {
+        name: "cl_show_observer_crosshair",
+        description: Some(
+            "Show the crosshair of the player being observed. 0 = off, 1 = friends and party only, 2 = everyone",
+        ),
+        flags: None,
+        rva: 0x25C1848,
+    },
+    ConVar {
+        name: "cl_show_playernames_max_chars_console",
+        description: Some(
+            "Shows all player names (including bots) as 16 W's.",
+        ),
+        flags: None,
+        rva: 0x2527270,
+    },
+    ConVar {
+        name: "cl_show_quest_info",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EC9C8,
+    },
+    ConVar {
+        name: "cl_show_splashes",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x255B210,
+    },
+    ConVar {
+        name: "cl_showframenumber",
+        description: Some(
+            "Show current framenumber",
+        ),
+        flags: None,
+        rva: 0x2558C10,
+    },
+    ConVar {
+        name: "cl_showloadout",
+        description: Some(
+            "Toggles display of current loadout.",
+        ),
+        flags: None,
+        rva: 0x2571FA0,
+    },
+    ConVar {
+        name: "cl_skeleton_instance_smear_boneflags",
+        description: Some(
+            "Smear boneflags across the model.  Costs computation, but tests to make sure your bone flags are consistent.",
+        ),
+        flags: Cheat,
+        rva: 0x254FAC0,
+    },
+    ConVar {
+        name: "cl_skip_hierarchy_update_for_unchanged_entities",
+        description: Some(
+            "Skip updating hierarchy information in PostDataUpdate for entities that have not changed",
+        ),
+        flags: None,
+        rva: 0x23B3EF8,
+    },
+    ConVar {
+        name: "cl_skip_update_animations",
+        description: Some(
+            "Enable to skip game animations",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x23B3E88,
+    },
+    ConVar {
+        name: "cl_smooth_draw_debug",
+        description: None,
+        flags: Cheat,
+        rva: 0x25541B8,
+    },
+    ConVar {
+        name: "cl_snd_new_visualize",
+        description: Some(
+            "Displays soundevent name played at it's 3d position",
+        ),
+        flags: Cheat,
+        rva: 0x2563AD8,
+    },
+    ConVar {
+        name: "cl_sniper_auto_rezoom",
+        description: Some(
+            "Auto-rezoom snipers after a shot",
+        ),
+        flags: None,
+        rva: 0x24C3160,
+    },
+    ConVar {
+        name: "cl_sniper_delay_unscope",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x2526E28,
+    },
+    ConVar {
+        name: "cl_sniper_show_inaccuracy",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x2526E38,
+    },
+    ConVar {
+        name: "cl_spec_show_bindings",
+        description: Some(
+            "Toggle the visibility of the spectator bindings.",
+        ),
+        flags: None,
+        rva: 0x256A650,
+    },
+    ConVar {
+        name: "cl_spec_stats",
+        description: None,
+        flags: None,
+        rva: 0x25D44B8,
+    },
+    ConVar {
+        name: "cl_spec_use_tournament_content_standards",
+        description: None,
+        flags: None,
+        rva: 0x252B8C8,
+    },
+    ConVar {
+        name: "cl_spectator_predict",
+        description: Some(
+            "Enable 'TrueView' when spectating another player, which attempts to recreate the client's experience more accurately.  The server may not allow this at certain times.",
+        ),
+        flags: None,
+        rva: 0x255EC00,
+    },
+    ConVar {
+        name: "cl_svc_usercmds_delta_validate",
+        description: Some(
+            "Validate consistency of delta-encoded user commands.  Requires server to have sv_cq_validate_encoded_svc_usercmds enabled.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2558550,
+    },
+    ConVar {
+        name: "cl_teamcounter_playercount_instead_of_avatars",
+        description: None,
+        flags: None,
+        rva: 0x25D0320,
+    },
+    ConVar {
+        name: "cl_teamid_overhead_colors_show",
+        description: Some(
+            "Show team overhead id in teammate color",
+        ),
+        flags: None,
+        rva: 0x2571F70,
+    },
+    ConVar {
+        name: "cl_teamid_overhead_maxdist",
+        description: Some(
+            "max distance at which the overhead team id icons will show",
+        ),
+        flags: None,
+        rva: 0x256A670,
+    },
+    ConVar {
+        name: "cl_teamid_overhead_maxdist_spec",
+        description: Some(
+            "max distance at which the overhead team id icons will show when a spectator",
+        ),
+        flags: None,
+        rva: 0x256A680,
+    },
+    ConVar {
+        name: "cl_teammate_colors_show",
+        description: Some(
+            "In competitive, 1 = show teammates as separate colors in the radar, scoreboard, etc., 2 = show colors and letters",
+        ),
+        flags: None,
+        rva: 0x25272D8,
+    },
+    ConVar {
+        name: "cl_tracer_frequency_override",
+        description: Some(
+            "Override tracer frequency (-1 to disable)",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x252E910,
+    },
+    ConVar {
+        name: "cl_track_aim_head_log_closest",
+        description: Some(
+            "Log when closest distance to head was reached and what it was",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25B7C98,
+    },
+    ConVar {
+        name: "cl_track_render_eye_angles",
+        description: Some(
+            "Spew render eye angles",
+        ),
+        flags: Cheat,
+        rva: 0x25B7CA8,
+    },
+    ConVar {
+        name: "cl_trueview_show_doa_predictions",
+        description: Some(
+            "If true, trueview will recreate the original player experience, including commands that were predicted clientside but never executed on the server because the player was dead when they arrived.",
+        ),
+        flags: None,
+        rva: 0x255EC10,
+    },
+    ConVar {
+        name: "cl_trueview_show_status",
+        description: Some(
+            "0=Never; 1=Only if there is a problem; 2=always",
+        ),
+        flags: None,
+        rva: 0x25EF370,
+    },
+    ConVar {
+        name: "cl_ui_particles_destroy_when_not_painting",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25C3F98,
+    },
+    ConVar {
+        name: "cl_use_entity_as_targetid",
+        description: None,
+        flags: ClientDll,
+        rva: 0x256A538,
+    },
+    ConVar {
+        name: "cl_use_last_selected_weapon_slot_position",
+        description: Some(
+            "Use the last selected weapon slot position when switching back to a weapon slot.",
+        ),
+        flags: None,
+        rva: 0x25EF000,
+    },
+    ConVar {
+        name: "cl_use_opens_buy_menu",
+        description: Some(
+            "Pressing the +use key will open the buy menu if in a buy zone (just as if you pressed the 'buy' key).",
+        ),
+        flags: None,
+        rva: 0x24B5B80,
+    },
+    ConVar {
+        name: "cl_versus_intro",
+        description: None,
+        flags: None,
+        rva: 0x2571F50,
+    },
+    ConVar {
+        name: "cl_viewing_vanity_loadout",
+        description: None,
+        flags: UserInfo,
+        rva: 0x25248D8,
+    },
+    ConVar {
+        name: "cl_viewmodelsclonedasworld",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24C2D30,
+    },
+    ConVar {
+        name: "cl_vrr_recommendation_dont_show_again",
+        description: None,
+        flags: None,
+        rva: 0x25D41F8,
+    },
+    ConVar {
+        name: "cl_wallbang_heavy_threshold",
+        description: Some(
+            "The Threshold where to switch from Light to Heavy Wallbang tracer",
+        ),
+        flags: None,
+        rva: 0x24C2D60,
+    },
+    ConVar {
+        name: "cl_weapon_debug_print_accuracy",
+        description: None,
+        flags: None,
+        rva: 0x252E950,
+    },
+    ConVar {
+        name: "cl_weapon_selection_rarity_color",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25D04E0,
+    },
+    ConVar {
+        name: "cl_weapon_stealth_reload_toggle",
+        description: Some(
+            "Should the silent reload act like a toggle",
+        ),
+        flags: None,
+        rva: 0x24C2E40,
+    },
+    ConVar {
+        name: "closecaption",
+        description: Some(
+            "Enable close captioning.",
+        ),
+        flags: None,
+        rva: 0x2568AD0,
+    },
+    ConVar {
+        name: "cloth_hudmodel_presettle_log",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EA548,
+    },
+    ConVar {
+        name: "cloth_interp_rot",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x254FB90,
+    },
+    ConVar {
+        name: "cloth_iv_store_back",
+        description: None,
+        flags: Replicated,
+        rva: 0x254FBC0,
+    },
+    ConVar {
+        name: "cloth_sim_on_tick",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x23B60A8,
+    },
+    ConVar {
+        name: "cloth_smooth_motion_correct",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x23B6158,
+    },
+    ConVar {
+        name: "cloth_update",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x23B60C8,
+    },
+    ConVar {
+        name: "cojob_lock_hold_warning_threshold_ms",
+        description: Some(
+            "How long in milliseconds before we warn about lock hold duration",
+        ),
+        flags: Replicated,
+        rva: 0x27976A0,
+    },
+    ConVar {
+        name: "cojob_max_no_yield_time_us",
+        description: Some(
+            "Will spew if a job takes longer than the specified number of microseconds",
+        ),
+        flags: Replicated,
+        rva: 0x2797690,
+    },
+    ConVar {
+        name: "composite_material_cache_count_max",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B7BC0,
+    },
+    ConVar {
+        name: "composite_material_dump_images",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B7C10,
+    },
+    ConVar {
+        name: "composite_material_save_to_disk",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B7C20,
+    },
+    ConVar {
+        name: "composite_material_use_gpu",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B7BD0,
+    },
+    ConVar {
+        name: "composite_material_use_gpu_endpoint_optimization",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B7C00,
+    },
+    ConVar {
+        name: "composite_material_use_gpu_perceptual_error_metric",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B7BF0,
+    },
+    ConVar {
+        name: "compositematerial_showdebugwindow",
+        description: Some(
+            "Source2/Composite Material Debug",
+        ),
+        flags: None,
+        rva: 0x255A950,
+    },
+    ConVar {
+        name: "cq_enable",
+        description: Some(
+            "Run one usercmd per server tick and maintain a buffer.  Client speeds up/slows down it's usercmd tick rate to maintain server command queue buffering.",
+        ),
+        flags: Replicated,
+        rva: 0x2536200,
+    },
+    ConVar {
+        name: "crosshair",
+        description: None,
+        flags: None,
+        rva: 0x2571F10,
+    },
+    ConVar {
+        name: "cs2_bomb_damage_showdebugwindow",
+        description: Some(
+            "CSGO/Bomb Damage",
+        ),
+        flags: None,
+        rva: 0x255A980,
+    },
+    ConVar {
+        name: "cs_minimap_create_output_size",
+        description: Some(
+            "Size of minimap texture generated with cs_minimap_create (512 default)",
+        ),
+        flags: None,
+        rva: 0x24B7AE0,
+    },
+    ConVar {
+        name: "cs_minimap_renderdoc_capture_enabled",
+        description: None,
+        flags: None,
+        rva: 0x24B7B00,
+    },
+    ConVar {
+        name: "cs_minimap_rendering_msaa_mode",
+        description: Some(
+            "MSAA mode used for minimap rendering 0-none, 1-2xMSAA, 2-4xMSAA, 3-6X, 4-8X, etc",
+        ),
+        flags: None,
+        rva: 0x24B7AF0,
+    },
+    ConVar {
+        name: "cs_steamvideo_max_kills_per_multikill",
+        description: Some(
+            "Max number of kills for a single multikill event",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25B7DC0,
+    },
+    ConVar {
+        name: "csgo_fatdemo_enable",
+        description: None,
+        flags: None,
+        rva: 0x255A9F0,
+    },
+    ConVar {
+        name: "csgo_use_fullsort_for_opaque",
+        description: Some(
+            "fullsort the opaque pass when there wasn't a depth prepass",
+        ),
+        flags: Cheat,
+        rva: 0x25F05E8,
+    },
+    ConVar {
+        name: "csm_bias_override_0",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ACD8,
+    },
+    ConVar {
+        name: "csm_bias_override_1",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC08,
+    },
+    ConVar {
+        name: "csm_bias_override_2",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC98,
+    },
+    ConVar {
+        name: "csm_bias_override_3",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC58,
+    },
+    ConVar {
+        name: "csm_cascade0_override_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ABF8,
+    },
+    ConVar {
+        name: "csm_cascade1_override_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC88,
+    },
+    ConVar {
+        name: "csm_cascade2_override_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AD08,
+    },
+    ConVar {
+        name: "csm_cascade3_override_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ACE8,
+    },
+    ConVar {
+        name: "csm_cascade_viewdir_shadow_bias_scale",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ABC8,
+    },
+    ConVar {
+        name: "csm_max_dist_between_caster_and_receiver",
+        description: Some(
+            "default pushback",
+        ),
+        flags: Cheat,
+        rva: 0x271ACC8,
+    },
+    ConVar {
+        name: "csm_max_visible_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AD68,
+    },
+    ConVar {
+        name: "csm_shadow_worldview_align_x_to_u",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC68,
+    },
+    ConVar {
+        name: "csm_shadow_worldview_shear_align_z_to_v",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AD48,
+    },
+    ConVar {
+        name: "csm_sst_max_visible_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ACF8,
+    },
+    ConVar {
+        name: "csm_sst_pushback_distance",
+        description: Some(
+            "default pushback",
+        ),
+        flags: Cheat,
+        rva: 0x271AD58,
+    },
+    ConVar {
+        name: "csm_sst_shadow_focus_region_maxz",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ABA8,
+    },
+    ConVar {
+        name: "csm_sst_shadow_focus_region_minz",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ABE8,
+    },
+    ConVar {
+        name: "csm_sst_vertical_depth_shear_enable",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC28,
+    },
+    ConVar {
+        name: "csm_viewdir_shadow_bias",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC38,
+    },
+    ConVar {
+        name: "csm_viewmodel_max_shadow_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AB98,
+    },
+    ConVar {
+        name: "csm_viewmodel_max_visible_dist",
+        description: None,
+        flags: Cheat,
+        rva: 0x271ACA8,
+    },
+    ConVar {
+        name: "csm_viewmodel_nearz",
+        description: None,
+        flags: Cheat,
+        rva: 0x271AC78,
+    },
+    ConVar {
+        name: "debug_async_data_panel_override_state",
+        description: Some(
+            "Force ALL async data panels to be in a specific state. -1:disabled, 0:failure, 1:loading, 2:success",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x273D620,
+    },
+    ConVar {
+        name: "debug_destructible_parts",
+        description: Some(
+            "Draw debug information for destructible parts.",
+        ),
+        flags: Replicated,
+        rva: 0x253CEC8,
+    },
+    ConVar {
+        name: "debug_destructible_parts_enabled",
+        description: Some(
+            "Toggle enabling/disabling the destructible parts system for debug.",
+        ),
+        flags: None,
+        rva: 0x253CEF8,
+    },
+    ConVar {
+        name: "debug_destructible_parts_radius_damage",
+        description: None,
+        flags: Replicated,
+        rva: 0x253CED8,
+    },
+    ConVar {
+        name: "debug_error_model",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25320B0,
+    },
+    ConVar {
+        name: "debug_radial_damage",
+        description: None,
+        flags: None,
+        rva: 0x255B2D8,
+    },
+    ConVar {
+        name: "debug_shared_random",
+        description: None,
+        flags: Replicated,
+        rva: 0x2550570,
+    },
+    ConVar {
+        name: "debug_video_config_cvars",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25C3320,
+    },
+    ConVar {
+        name: "demo_pause_at_end",
+        description: Some(
+            "Pause demo playback when the end of the file is reached, otherwise quit to main menu.",
+        ),
+        flags: None,
+        rva: 0x25BE620,
+    },
+    ConVar {
+        name: "demo_ui_mode",
+        description: Some(
+            "UI mode for demo playback. 0 = disabled, 1 = minimal, 2 = full",
+        ),
+        flags: None,
+        rva: 0x25CF350,
+    },
+    ConVar {
+        name: "destructible_parts_destroy_parts_when_gibbing",
+        description: None,
+        flags: Replicated,
+        rva: 0x253CF08,
+    },
+    ConVar {
+        name: "dev_create_bhop_reports",
+        description: Some(
+            "Whether we should create bhop reports when you jump. Reports are created for the client and server and are numbered monotonically",
+        ),
+        flags: None,
+        rva: 0x252B570,
+    },
+    ConVar {
+        name: "dev_create_move_report",
+        description: Some(
+            "Whether we should create move reports when you push movement keys. Reports are created for the server and are numbered monotonically",
+        ),
+        flags: None,
+        rva: 0x252B5D8,
+    },
+    ConVar {
+        name: "dev_create_smooth_motion_report",
+        description: None,
+        flags: None,
+        rva: 0x23B6178,
+    },
+    ConVar {
+        name: "dev_cs_force_disable_move",
+        description: Some(
+            "forcibly prevent players from moving",
+        ),
+        flags: None,
+        rva: 0x252B8F8,
+    },
+    ConVar {
+        name: "dev_cs_frame_firing_enable",
+        description: Some(
+            "Enable that firing will pretend like it's happening on frames.",
+        ),
+        flags: None,
+        rva: 0x24C2CE0,
+    },
+    ConVar {
+        name: "dev_cs_frame_firing_insert_idle_pose_now",
+        description: Some(
+            "Should we insert the idle pose at this time to make the animation interpolation punchier?",
+        ),
+        flags: None,
+        rva: 0x24C2D10,
+    },
+    ConVar {
+        name: "dev_cs_frame_firing_play_animevents",
+        description: Some(
+            "Should we play the animevents that animgraph will skip over?",
+        ),
+        flags: None,
+        rva: 0x24C2D20,
+    },
+    ConVar {
+        name: "dev_cs_frame_firing_skip_first_frame_enable",
+        description: Some(
+            "Should we skip the first frame of shooting to make the animation punchier?",
+        ),
+        flags: None,
+        rva: 0x24C2D00,
+    },
+    ConVar {
+        name: "dev_cs_frame_firing_tick_offset_enable",
+        description: Some(
+            "Should we offset the current frame to the tick",
+        ),
+        flags: None,
+        rva: 0x24C2CF0,
+    },
+    ConVar {
+        name: "econ_debug_loadout_ui",
+        description: Some(
+            "Show debug data when players change their loadout.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x24D1BA8,
+    },
+    ConVar {
+        name: "econ_enable_inventory_images",
+        description: Some(
+            "allow inventory image rendering for use by scaleform",
+        ),
+        flags: None,
+        rva: 0x25EDE08,
+    },
+    ConVar {
+        name: "econ_inventory_image_pinboard",
+        description: None,
+        flags: None,
+        rva: 0x25EDE18,
+    },
+    ConVar {
+        name: "enable_boneflex",
+        description: None,
+        flags: Archive,
+        rva: 0x2532020,
+    },
+    ConVar {
+        name: "english",
+        description: Some(
+            "If set to 1, running the english language set of assets.",
+        ),
+        flags: UserInfo,
+        rva: 0x2568B30,
+    },
+    ConVar {
+        name: "ent_actornames_fontsize",
+        description: Some(
+            "ent_actornames font size",
+        ),
+        flags: None,
+        rva: 0x23773A0,
+    },
+    ConVar {
+        name: "ent_debug_draw_thinkers",
+        description: None,
+        flags: Replicated,
+        rva: 0x255E248,
+    },
+    ConVar {
+        name: "ent_messages_draw",
+        description: Some(
+            "Visualizes all entity input/output activity.",
+        ),
+        flags: None,
+        rva: 0x2543F18,
+    },
+    ConVar {
+        name: "eom_local_player_defeat_anim_enabled",
+        description: None,
+        flags: None,
+        rva: 0x25C1B48,
+    },
+    ConVar {
+        name: "ff_damage_decoy_explosion",
+        description: Some(
+            "Enables or disables team damage from decoy detonation",
+        ),
+        flags: None,
+        rva: 0x24B5300,
+    },
+    ConVar {
+        name: "filter_player_simulation_time",
+        description: None,
+        flags: None,
+        rva: 0x2377320,
+    },
+    ConVar {
+        name: "fire_use_modifier",
+        description: None,
+        flags: Replicated,
+        rva: 0x25320C0,
+    },
+    ConVar {
+        name: "fish_debug",
+        description: Some(
+            "Show debug info for fish",
+        ),
+        flags: Cheat,
+        rva: 0x2554518,
+    },
+    ConVar {
+        name: "fog_enable",
+        description: Some(
+            "Enable fog",
+        ),
+        flags: Cheat,
+        rva: 0x2564018,
+    },
+    ConVar {
+        name: "fog_enableskybox",
+        description: None,
+        flags: Cheat,
+        rva: 0x2564068,
+    },
+    ConVar {
+        name: "footstep_debug",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531DC8,
+    },
+    ConVar {
+        name: "force_spectator_only_tools",
+        description: None,
+        flags: None,
+        rva: 0x2574288,
+    },
+    ConVar {
+        name: "fx_drawmetalspark",
+        description: Some(
+            "Draw metal spark effects.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2569480,
+    },
+    ConVar {
+        name: "g_debug_ragdoll_visualize",
+        description: None,
+        flags: Cheat,
+        rva: 0x2554210,
+    },
+    ConVar {
+        name: "g_ragdoll_important_maxcount",
+        description: None,
+        flags: Replicated,
+        rva: 0x255ED80,
+    },
+    ConVar {
+        name: "g_ragdoll_maxcount",
+        description: None,
+        flags: Replicated,
+        rva: 0x255ED08,
+    },
+    ConVar {
+        name: "game_online",
+        description: Some(
+            "The current game is online.",
+        ),
+        flags: None,
+        rva: 0x24B5408,
+    },
+    ConVar {
+        name: "game_particle_manager_requeue_messages",
+        description: None,
+        flags: Hidden,
+        rva: 0x2543DF8,
+    },
+    ConVar {
+        name: "game_public",
+        description: Some(
+            "The current game is public.",
+        ),
+        flags: None,
+        rva: 0x24B5418,
+    },
+    ConVar {
+        name: "gameinstructor_enable",
+        description: Some(
+            "Display in game lessons that teach new players.",
+        ),
+        flags: None,
+        rva: 0x25569D0,
+    },
+    ConVar {
+        name: "gameinstructor_find_errors",
+        description: Some(
+            "Set to 1 and the game instructor will run EVERY scripted command to uncover errors.",
+        ),
+        flags: Cheat,
+        rva: 0x25569C0,
+    },
+    ConVar {
+        name: "healthshot_allow_use_at_full",
+        description: None,
+        flags: None,
+        rva: 0x24C0310,
+    },
+    ConVar {
+        name: "healthshot_health",
+        description: None,
+        flags: None,
+        rva: 0x24C02E0,
+    },
+    ConVar {
+        name: "hostage_is_silent",
+        description: Some(
+            "When set, the hostage won't play any code driven response rules lines",
+        ),
+        flags: None,
+        rva: 0x24B6090,
+    },
+    ConVar {
+        name: "hud_showtargetid",
+        description: Some(
+            "Enables display of target names",
+        ),
+        flags: None,
+        rva: 0x2571F30,
+    },
+    ConVar {
+        name: "hullivr_edge_merge_tan",
+        description: Some(
+            "Should we try to straighten two faces connected to this edge? (tangent)",
+        ),
+        flags: Replicated,
+        rva: 0x279C060,
+    },
+    ConVar {
+        name: "hullivr_faceisland_merge_disp",
+        description: Some(
+            "Should we straighten face island if the displacement is this much? (inches)",
+        ),
+        flags: Replicated,
+        rva: 0x279C080,
+    },
+    ConVar {
+        name: "hullivr_faceisland_merge_tan",
+        description: Some(
+            "Should we try to straighten an island of faces deviating from their average normal (tangent)?",
+        ),
+        flags: Replicated,
+        rva: 0x279C070,
+    },
+    ConVar {
+        name: "ik_debug_groundtraces",
+        description: Some(
+            "Show IK trace related details",
+        ),
+        flags: None,
+        rva: 0x254FAB0,
+    },
+    ConVar {
+        name: "ik_debug_perlin_solver",
+        description: None,
+        flags: Replicated,
+        rva: 0x26EF1E8,
+    },
+    ConVar {
+        name: "ik_hinge_debug_bone_index",
+        description: None,
+        flags: None,
+        rva: 0x272DBC0,
+    },
+    ConVar {
+        name: "imgui_debug_draw_dashboard_toggle_pause",
+        description: Some(
+            "Dashboard/Pause Game When Activated",
+        ),
+        flags: None,
+        rva: 0x253CD08,
+    },
+    ConVar {
+        name: "imgui_debug_draw_dashboard_window",
+        description: Some(
+            "Dashboard/Show Dashboard",
+        ),
+        flags: None,
+        rva: 0x253CCE8,
+    },
+    ConVar {
+        name: "imgui_debug_draw_dashboard_window_toggle_focus",
+        description: Some(
+            "Dashboard toggle focus",
+        ),
+        flags: None,
+        rva: 0x253CCF8,
+    },
+    ConVar {
+        name: "imgui_domain",
+        description: Some(
+            "1 == client, 2 == server",
+        ),
+        flags: None,
+        rva: 0x253CC98,
+    },
+    ConVar {
+        name: "imgui_enable",
+        description: Some(
+            "if imgui should display",
+        ),
+        flags: None,
+        rva: 0x253CCA8,
+    },
+    ConVar {
+        name: "imgui_enable_input",
+        description: Some(
+            "if imgui should consume input",
+        ),
+        flags: None,
+        rva: 0x253CCC8,
+    },
+    ConVar {
+        name: "imgui_ent_text_enable",
+        description: Some(
+            "Show Entity Text in Window",
+        ),
+        flags: None,
+        rva: 0x253CD18,
+    },
+    ConVar {
+        name: "imgui_show_bullets",
+        description: Some(
+            "CSGO/Bullets",
+        ),
+        flags: None,
+        rva: 0x24BDD20,
+    },
+    ConVar {
+        name: "imgui_show_cs2_worldmodel",
+        description: Some(
+            "CSGO/WorldModel",
+        ),
+        flags: None,
+        rva: 0x24BDD80,
+    },
+    ConVar {
+        name: "imgui_show_grenades_window",
+        description: Some(
+            "CSGO/Show Grenades History",
+        ),
+        flags: None,
+        rva: 0x24BDD50,
+    },
+    ConVar {
+        name: "imgui_temp_enable",
+        description: Some(
+            "if imgui should display temporarily",
+        ),
+        flags: None,
+        rva: 0x253CCB8,
+    },
+    ConVar {
+        name: "in_spewent",
+        description: Some(
+            "Which entity should we spew input for? (Useful for debugging bot input)",
+        ),
+        flags: None,
+        rva: 0x254A1B0,
+    },
+    ConVar {
+        name: "inferno_ct_experiment",
+        description: Some(
+            "enable ct incendiary experiment",
+        ),
+        flags: None,
+        rva: 0x25BF498,
+    },
+    ConVar {
+        name: "input_filter_relative_analog_inputs",
+        description: None,
+        flags: Archive,
+        rva: 0x25F1450,
+    },
+    ConVar {
+        name: "joy_advanced",
+        description: None,
+        flags: Archive,
+        rva: 0x2559508,
+    },
+    ConVar {
+        name: "joy_circle_correct_mode",
+        description: None,
+        flags: None,
+        rva: 0x255BBC8,
+    },
+    ConVar {
+        name: "joy_circle_correct_mode_vehicle",
+        description: None,
+        flags: None,
+        rva: 0x255BBD8,
+    },
+    ConVar {
+        name: "joy_display_input",
+        description: None,
+        flags: Archive,
+        rva: 0x255E008,
+    },
+    ConVar {
+        name: "joy_movement_stick",
+        description: Some(
+            "Which stick controls movement (0 is left stick)",
+        ),
+        flags: None,
+        rva: 0x25595A8,
+    },
+    ConVar {
+        name: "joy_response_move",
+        description: None,
+        flags: None,
+        rva: 0x255BBA8,
+    },
+    ConVar {
+        name: "joystick",
+        description: Some(
+            "True if the joystick is enabled, false otherwise.",
+        ),
+        flags: Archive,
+        rva: 0x2558CE8,
+    },
+    ConVar {
+        name: "labelled_debug_helper_arc_segments",
+        description: None,
+        flags: None,
+        rva: 0x26EDF40,
+    },
+    ConVar {
+        name: "labelled_debug_helper_enabled",
+        description: None,
+        flags: None,
+        rva: 0x26EDF10,
+    },
+    ConVar {
+        name: "labelled_debug_helper_scale",
+        description: None,
+        flags: None,
+        rva: 0x26EDF30,
+    },
+    ConVar {
+        name: "labelled_debug_helper_show_position",
+        description: None,
+        flags: None,
+        rva: 0x26EDF50,
+    },
+    ConVar {
+        name: "labelled_debug_helper_show_text",
+        description: None,
+        flags: None,
+        rva: 0x26EDF20,
+    },
+    ConVar {
+        name: "labelled_debug_helper_skeleton_show_bone_names",
+        description: None,
+        flags: None,
+        rva: 0x26EDF60,
+    },
+    ConVar {
+        name: "leaderboards_cache_duration",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x249FCF8,
+    },
+    ConVar {
+        name: "lobby_stats_fake",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25751F0,
+    },
+    ConVar {
+        name: "lockMoveControllerRet",
+        description: None,
+        flags: Archive,
+        rva: 0x2571F20,
+    },
+    ConVar {
+        name: "mapoverview_allow_client_draw",
+        description: Some(
+            "Allow a client to draw on the map overview",
+        ),
+        flags: None,
+        rva: 0x25C2A58,
+    },
+    ConVar {
+        name: "mat_colcorrection_forceentitiesclientside",
+        description: Some(
+            "Forces color correction entities to be updated on the client",
+        ),
+        flags: Cheat,
+        rva: 0x2554250,
+    },
+    ConVar {
+        name: "mat_disable_normal_mapping",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFC28,
+    },
+    ConVar {
+        name: "mesh_calculate_curvature_smooth_invert",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x272DA40,
+    },
+    ConVar {
+        name: "mesh_calculate_curvature_smooth_weight",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x272DA50,
+    },
+    ConVar {
+        name: "mouse_inverty",
+        description: None,
+        flags: None,
+        rva: 0x255BBE8,
+    },
+    ConVar {
+        name: "mp_allowspectators",
+        description: Some(
+            "toggles whether the server allows spectator mode or not",
+        ),
+        flags: Replicated,
+        rva: 0x254A230,
+    },
+    ConVar {
+        name: "mp_anyone_can_pickup_c4",
+        description: Some(
+            "If set, everyone can pick up the c4, not just Ts.",
+        ),
+        flags: None,
+        rva: 0x24B55E0,
+    },
+    ConVar {
+        name: "mp_buy_allow_grenades",
+        description: Some(
+            "Whether players can purchase grenades from the buy menu or not.",
+        ),
+        flags: None,
+        rva: 0x24B54E0,
+    },
+    ConVar {
+        name: "mp_buy_allow_guns",
+        description: Some(
+            "Whether players can purchase guns: pistols (1), SMGs (2), rifles (4), shotguns (8), sniper rifles (16), heavy MGs (32).",
+        ),
+        flags: None,
+        rva: 0x24B54F0,
+    },
+    ConVar {
+        name: "mp_c4_cannot_be_defused",
+        description: Some(
+            "If set, the planted c4 cannot be defused.",
+        ),
+        flags: None,
+        rva: 0x24B55F0,
+    },
+    ConVar {
+        name: "mp_c4timer",
+        description: Some(
+            "how long from when the C4 is armed until it blows",
+        ),
+        flags: None,
+        rva: 0x24B5B10,
+    },
+    ConVar {
+        name: "mp_chattime",
+        description: Some(
+            "amount of time players can chat after the game is over",
+        ),
+        flags: Replicated,
+        rva: 0x24B53E0,
+    },
+    ConVar {
+        name: "mp_consecutive_loss_aversion",
+        description: Some(
+            "How loss streak is affected with round win: 0 = win fully resets loss bonus, 1 = first win steps down loss bonus, 2 = first win holds loss bonus and step down starting with second win",
+        ),
+        flags: None,
+        rva: 0x24B52D0,
+    },
+    ConVar {
+        name: "mp_consecutive_loss_max",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x24B52B0,
+    },
+    ConVar {
+        name: "mp_damage_headshot_only",
+        description: Some(
+            "Determines whether non-headshot hits do any damage.",
+        ),
+        flags: None,
+        rva: 0x24B5B20,
+    },
+    ConVar {
+        name: "mp_death_drop_c4",
+        description: Some(
+            "Whether c4 is droppable",
+        ),
+        flags: None,
+        rva: 0x24B5850,
+    },
+    ConVar {
+        name: "mp_death_drop_defuser",
+        description: Some(
+            "Drop defuser on player death",
+        ),
+        flags: None,
+        rva: 0x24B5870,
+    },
+    ConVar {
+        name: "mp_death_drop_grenade",
+        description: Some(
+            "Which grenade to drop on player death: 0=none, 1=best, 2=current or best, 3=all grenades",
+        ),
+        flags: None,
+        rva: 0x24B5860,
+    },
+    ConVar {
+        name: "mp_death_drop_gun",
+        description: Some(
+            "Which gun to drop on player death: 0=none, 1=best, 2=current or best, 3=both",
+        ),
+        flags: None,
+        rva: 0x24B5840,
+    },
+    ConVar {
+        name: "mp_death_drop_healthshot",
+        description: Some(
+            "Drop healthshot on player death",
+        ),
+        flags: None,
+        rva: 0x24B5890,
+    },
+    ConVar {
+        name: "mp_death_drop_taser",
+        description: Some(
+            "Drop taser on player death",
+        ),
+        flags: None,
+        rva: 0x24B5880,
+    },
+    ConVar {
+        name: "mp_default_team_winner_no_objective",
+        description: Some(
+            "If the map doesn't define an objective (bomb, hostage, etc), the value of this convar will declare the winner when the time runs out in the round.",
+        ),
+        flags: None,
+        rva: 0x24B5980,
+    },
+    ConVar {
+        name: "mp_display_kill_assists",
+        description: Some(
+            "Whether to display and score player assists",
+        ),
+        flags: None,
+        rva: 0x24B5810,
+    },
+    ConVar {
+        name: "mp_dm_bonus_percent",
+        description: Some(
+            "Percent of points additionally awarded when someone gets a kill with the bonus weapon during the bonus period.",
+        ),
+        flags: None,
+        rva: 0x24B5040,
+    },
+    ConVar {
+        name: "mp_dm_kill_base_score",
+        description: Some(
+            "Number of base points to award for a kill in deathmatch.  Cheaper weapons award 1 or 2 additional points.",
+        ),
+        flags: None,
+        rva: 0x24B5030,
+    },
+    ConVar {
+        name: "mp_dm_taser_bonus_streak_max",
+        description: Some(
+            "Maximum times to multiply the score for getting a streak of taser kills in a single life.",
+        ),
+        flags: None,
+        rva: 0x24B5050,
+    },
+    ConVar {
+        name: "mp_dm_teammode_bonus_score",
+        description: Some(
+            "Team deathmatch victory points to award for kill with bonus weapon",
+        ),
+        flags: None,
+        rva: 0x24B57E0,
+    },
+    ConVar {
+        name: "mp_dm_teammode_kill_score",
+        description: Some(
+            "Team deathmatch victory points to award for enemy kill",
+        ),
+        flags: None,
+        rva: 0x24B57D0,
+    },
+    ConVar {
+        name: "mp_drop_grenade_enable",
+        description: Some(
+            "Allows players to drop grenades.",
+        ),
+        flags: None,
+        rva: 0x252E8E0,
+    },
+    ConVar {
+        name: "mp_drop_knife_enable",
+        description: Some(
+            "Allows players to drop knives.",
+        ),
+        flags: None,
+        rva: 0x252E8D0,
+    },
+    ConVar {
+        name: "mp_endmatch_votenextmap",
+        description: Some(
+            "Whether or not players vote for the next map at the end of the match when the final scoreboard comes up",
+        ),
+        flags: None,
+        rva: 0x24B59F0,
+    },
+    ConVar {
+        name: "mp_endmatch_votenextmap_keepcurrent",
+        description: Some(
+            "If set, keeps the current map in the list of voting options.  If not set, the current map will not appear in the list of voting options.",
+        ),
+        flags: None,
+        rva: 0x24B5A00,
+    },
+    ConVar {
+        name: "mp_fadetoblack",
+        description: Some(
+            "fade a player's screen to black when he dies",
+        ),
+        flags: None,
+        rva: 0x254A240,
+    },
+    ConVar {
+        name: "mp_friendlyfire",
+        description: Some(
+            "Allows team members to injure other members of their team",
+        ),
+        flags: None,
+        rva: 0x255B330,
+    },
+    ConVar {
+        name: "mp_give_player_c4",
+        description: Some(
+            "Whether this map should spawn a c4 bomb for a player or not.",
+        ),
+        flags: None,
+        rva: 0x24B5830,
+    },
+    ConVar {
+        name: "mp_halftime",
+        description: Some(
+            "Determines whether the match switches sides in a halftime event.",
+        ),
+        flags: None,
+        rva: 0x24B5DD0,
+    },
+    ConVar {
+        name: "mp_hostages_rescuetowin",
+        description: Some(
+            "0 == all alive, any other number is the number the CT's need to rescue to win the round.",
+        ),
+        flags: None,
+        rva: 0x24B55C0,
+    },
+    ConVar {
+        name: "mp_hostages_takedamage",
+        description: Some(
+            "Whether or not hostages can be hurt.",
+        ),
+        flags: None,
+        rva: 0x24B55B0,
+    },
+    ConVar {
+        name: "mp_match_can_clinch",
+        description: Some(
+            "Can a team clinch and end the match by being so far ahead that the other team has no way to catching up?",
+        ),
+        flags: None,
+        rva: 0x24B5700,
+    },
+    ConVar {
+        name: "mp_match_restart_delay",
+        description: Some(
+            "Time (in seconds) until a match restarts.",
+        ),
+        flags: None,
+        rva: 0x24B53D0,
+    },
+    ConVar {
+        name: "mp_max_armor",
+        description: Some(
+            "Determines the highest level of armor allowed to be purchased. (0) None, (1) Kevlar, (2) Helmet",
+        ),
+        flags: None,
+        rva: 0x24B5DC0,
+    },
+    ConVar {
+        name: "mp_maxmoney",
+        description: Some(
+            "maximum amount of money allowed in a player's account",
+        ),
+        flags: None,
+        rva: 0x24B5530,
+    },
+    ConVar {
+        name: "mp_only_cts_rescue_hostages",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x24B6070,
+    },
+    ConVar {
+        name: "mp_overtime_enable",
+        description: Some(
+            "If a match ends in a tie, use overtime rules to determine winner",
+        ),
+        flags: None,
+        rva: 0x24B5570,
+    },
+    ConVar {
+        name: "mp_overtime_maxrounds",
+        description: Some(
+            "When overtime is enabled play additional rounds to determine winner",
+        ),
+        flags: None,
+        rva: 0x24B5590,
+    },
+    ConVar {
+        name: "mp_overtime_startmoney",
+        description: Some(
+            "Money assigned to all players at start of every overtime half",
+        ),
+        flags: None,
+        rva: 0x24B55A0,
+    },
+    ConVar {
+        name: "mp_plant_c4_anywhere",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x24C2BA8,
+    },
+    ConVar {
+        name: "mp_playercashawards",
+        description: Some(
+            "Players can earn money by performing in-game actions",
+        ),
+        flags: None,
+        rva: 0x24B5550,
+    },
+    ConVar {
+        name: "mp_promoted_item_enabled",
+        description: Some(
+            "Allow the purchasing of the promoted item.",
+        ),
+        flags: None,
+        rva: 0x2526F40,
+    },
+    ConVar {
+        name: "mp_randomspawn_los",
+        description: Some(
+            "If using mp_randomspawn, determines whether to test Line of Sight when spawning.",
+        ),
+        flags: None,
+        rva: 0x24B5DF0,
+    },
+    ConVar {
+        name: "mp_respawn_on_death_ct",
+        description: Some(
+            "When set to 1, counter-terrorists will respawn after dying.",
+        ),
+        flags: None,
+        rva: 0x24B59A0,
+    },
+    ConVar {
+        name: "mp_respawn_on_death_t",
+        description: Some(
+            "When set to 1, terrorists will respawn after dying.",
+        ),
+        flags: None,
+        rva: 0x24B5990,
+    },
+    ConVar {
+        name: "mp_retake_ct_count",
+        description: Some(
+            "Number of CT's when playing retakes.",
+        ),
+        flags: None,
+        rva: 0x24B5EF0,
+    },
+    ConVar {
+        name: "mp_retake_max_consecutive_rounds_same_target_site",
+        description: Some(
+            "Limit the number of consecutive rounds targeting the same site.",
+        ),
+        flags: None,
+        rva: 0x24B5FE0,
+    },
+    ConVar {
+        name: "mp_shoot_dropped_grenades",
+        description: Some(
+            "Dropped grenades detonate when shot.",
+        ),
+        flags: None,
+        rva: 0x252E8F0,
+    },
+    ConVar {
+        name: "mp_shorthanded_cash_bonus_ignore_kicked",
+        description: Some(
+            "Determines whether kicked players are included in the assessment for short-handedness",
+        ),
+        flags: None,
+        rva: 0x24B5630,
+    },
+    ConVar {
+        name: "mp_shorthanded_cash_bonus_round_delay",
+        description: Some(
+            "number of previous rounds that a team needs to have been shorthanded before they are eligible for the short-handed bonus",
+        ),
+        flags: None,
+        rva: 0x24B5620,
+    },
+    ConVar {
+        name: "mp_solid_enemies",
+        description: Some(
+            "How solid are enemies: 0 = transparent; 1 = fully solid",
+        ),
+        flags: None,
+        rva: 0x24B5DA0,
+    },
+    ConVar {
+        name: "mp_solid_teammates",
+        description: Some(
+            "How solid are teammates: 0 = transparent; 1 = fully solid; 2 = can stand on top of heads",
+        ),
+        flags: None,
+        rva: 0x24B5D90,
+    },
+    ConVar {
+        name: "mp_spectators_max",
+        description: Some(
+            "How many spectators are allowed in a match.",
+        ),
+        flags: None,
+        rva: 0x24B54C0,
+    },
+    ConVar {
+        name: "mp_startmoney",
+        description: Some(
+            "amount of money each player gets when they reset",
+        ),
+        flags: None,
+        rva: 0x24B5520,
+    },
+    ConVar {
+        name: "mp_team_timeout_max",
+        description: Some(
+            "Number of timeouts each team gets per match.",
+        ),
+        flags: None,
+        rva: 0x24B5350,
+    },
+    ConVar {
+        name: "mp_team_timeout_ot_max",
+        description: Some(
+            "Max number of timeouts each team can have per OT after all OT timeouts got added.",
+        ),
+        flags: None,
+        rva: 0x24B5380,
+    },
+    ConVar {
+        name: "mp_team_timeout_time",
+        description: Some(
+            "Duration of each timeout.",
+        ),
+        flags: None,
+        rva: 0x24B5340,
+    },
+    ConVar {
+        name: "mp_teamcashawards",
+        description: Some(
+            "Teams can earn money by performing in-game actions",
+        ),
+        flags: None,
+        rva: 0x24B5560,
+    },
+    ConVar {
+        name: "mp_teammates_are_enemies",
+        description: Some(
+            "When set, your teammates act as enemies and all players are valid targets.",
+        ),
+        flags: None,
+        rva: 0x24B6040,
+    },
+    ConVar {
+        name: "mp_tournament",
+        description: None,
+        flags: None,
+        rva: 0x24B5330,
+    },
+    ConVar {
+        name: "mp_warmup_items_drop_policy",
+        description: Some(
+            "Which items can drop during warmup (bitfield, 1=gun, 2=c4, 4=nade, 8=defuser, 16=taser, 32=healthshot)",
+        ),
+        flags: None,
+        rva: 0x24B58A0,
+    },
+    ConVar {
+        name: "mp_warmup_items_nocost",
+        description: Some(
+            "Determines whether weapons are free to buy during warmup.",
+        ),
+        flags: None,
+        rva: 0x252E900,
+    },
+    ConVar {
+        name: "mp_warmup_items_nocount_policy",
+        description: Some(
+            "Which items are unlimited during warmup (bitfield, 1=gun, 2=c4, 4=nade, 8=defuser/kevlar, 16=taser, 32=healthshot)",
+        ),
+        flags: None,
+        rva: 0x24B5960,
+    },
+    ConVar {
+        name: "mp_warmup_offline_enabled",
+        description: Some(
+            "Whether or not to do a warmup period at the start of a match in an offline (bot) match.",
+        ),
+        flags: None,
+        rva: 0x24B5510,
+    },
+    ConVar {
+        name: "mp_warmup_online_enabled",
+        description: Some(
+            "Whether or not to do a warmup period at the start of an online match.",
+        ),
+        flags: None,
+        rva: 0x24B5500,
+    },
+    ConVar {
+        name: "mp_weapons_allow_heavy",
+        description: Some(
+            "Determines which team, if any, can purchase Heavy guns. -1 = any; 0 = non; 2 = Ts; 3 = CTs.",
+        ),
+        flags: None,
+        rva: 0x24B5930,
+    },
+    ConVar {
+        name: "mp_weapons_allow_map_placed",
+        description: Some(
+            "If this convar is set, when a match starts, the game will not delete weapons placed in the map.",
+        ),
+        flags: None,
+        rva: 0x24B5970,
+    },
+    ConVar {
+        name: "mp_weapons_allow_pistols",
+        description: Some(
+            "Determines which team, if any, can purchase Pistols. -1 = any; 0 = non; 2 = Ts; 3 = CTs.",
+        ),
+        flags: None,
+        rva: 0x24B5910,
+    },
+    ConVar {
+        name: "mp_weapons_allow_rifles",
+        description: Some(
+            "Determines which team, if any, can purchase Rifles. -1 = any; 0 = non; 2 = Ts; 3 = CTs.",
+        ),
+        flags: None,
+        rva: 0x24B5940,
+    },
+    ConVar {
+        name: "mp_weapons_allow_smgs",
+        description: Some(
+            "Determines which team, if any, can purchase SMGs. -1 = any; 0 = non; 2 = Ts; 3 = CTs.",
+        ),
+        flags: None,
+        rva: 0x24B5920,
+    },
+    ConVar {
+        name: "mp_weapons_allow_typecount",
+        description: Some(
+            "Determines how many purchases of each weapon type allowed per player per round (0 to disallow purchasing, -1 to have no limit).",
+        ),
+        flags: None,
+        rva: 0x24B5950,
+    },
+    ConVar {
+        name: "mp_weapons_allow_zeus",
+        description: Some(
+            "Determines how many Zeus purchases a player can make per round (0 to disallow, -1 to have no limit).",
+        ),
+        flags: None,
+        rva: 0x24B5900,
+    },
+    ConVar {
+        name: "mp_weapons_max_gun_purchases_per_weapon_per_match",
+        description: Some(
+            "Max number of times a player may purchase any weapon per match",
+        ),
+        flags: None,
+        rva: 0x24B53B0,
+    },
+    ConVar {
+        name: "muzzle_flash_debug",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x255ABD0,
+    },
+    ConVar {
+        name: "option_duck_method",
+        description: Some(
+            "Input toggle control",
+        ),
+        flags: None,
+        rva: 0x254A140,
+    },
+    ConVar {
+        name: "option_speed_method",
+        description: Some(
+            "Input toggle control",
+        ),
+        flags: None,
+        rva: 0x252B7B8,
+    },
+    ConVar {
+        name: "panorama_async_compute_mipgen",
+        description: Some(
+            "use asynchronous compute for mipmap generation.",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x2369AA0,
+    },
+    ConVar {
+        name: "panorama_console_max_autocomplete",
+        description: None,
+        flags: Hidden,
+        rva: 0x273D6E8,
+    },
+    ConVar {
+        name: "panorama_console_max_history",
+        description: None,
+        flags: Hidden,
+        rva: 0x273D6D8,
+    },
+    ConVar {
+        name: "panorama_console_max_lines",
+        description: None,
+        flags: Hidden,
+        rva: 0x273D970,
+    },
+    ConVar {
+        name: "panorama_debug_movies",
+        description: None,
+        flags: Hidden,
+        rva: 0x272E6E0,
+    },
+    ConVar {
+        name: "panorama_dragscroll_maxflickvelocity",
+        description: Some(
+            "Maximum velocity for a drag scroll flick",
+        ),
+        flags: Hidden,
+        rva: 0x273DAD0,
+    },
+    ConVar {
+        name: "panorama_dragscroll_minflickvelocity",
+        description: Some(
+            "Minimum velocity that the mouse must be moving as mouse up time to qualify as a drag scroll flick",
+        ),
+        flags: Hidden,
+        rva: 0x273DAC0,
+    },
+    ConVar {
+        name: "panorama_focus_world_panels",
+        description: Some(
+            "when set request key focus when a world panel is enabled",
+        ),
+        flags: Archive,
+        rva: 0x2369A90,
+    },
+    ConVar {
+        name: "panorama_label_wrap_before_shrink",
+        description: Some(
+            "Should labels try to wrap text before using text-overflow: shrink",
+        ),
+        flags: Hidden,
+        rva: 0x272DE20,
+    },
+    ConVar {
+        name: "panorama_movie_async_load_size_bytes",
+        description: None,
+        flags: Hidden,
+        rva: 0x272E6F0,
+    },
+    ConVar {
+        name: "panorama_movie_force_not_ready_behavior",
+        description: None,
+        flags: Hidden,
+        rva: 0x272E700,
+    },
+    ConVar {
+        name: "parallel_perform_invalidate_physics",
+        description: None,
+        flags: None,
+        rva: 0x2544170,
+    },
+    ConVar {
+        name: "parallel_update_surrounding_bounds_in_spatial_partition_update",
+        description: None,
+        flags: None,
+        rva: 0x255A880,
+    },
+    ConVar {
+        name: "particle_cluster_nodraw",
+        description: None,
+        flags: Replicated,
+        rva: 0x2543E48,
+    },
+    ConVar {
+        name: "particle_cluster_use_collision_hulls",
+        description: None,
+        flags: Replicated,
+        rva: 0x2543E38,
+    },
+    ConVar {
+        name: "path_closest_point_debug",
+        description: None,
+        flags: None,
+        rva: 0x2547970,
+    },
+    ConVar {
+        name: "pawn_mimic_all",
+        description: None,
+        flags: None,
+        rva: 0x2536220,
+    },
+    ConVar {
+        name: "phys_agg_world_compounds",
+        description: None,
+        flags: None,
+        rva: 0x23B6058,
+    },
+    ConVar {
+        name: "phys_dynamic_scaling",
+        description: None,
+        flags: None,
+        rva: 0x254FB70,
+    },
+    ConVar {
+        name: "phys_expensive_shape_threshold",
+        description: None,
+        flags: Cheat,
+        rva: 0x254FB00,
+    },
+    ConVar {
+        name: "phys_log_updaters",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B6388,
+    },
+    ConVar {
+        name: "phys_multithreading_enabled",
+        description: Some(
+            "Enable/Disable Multithreading in VPhysics",
+        ),
+        flags: Replicated,
+        rva: 0x23B6268,
+    },
+    ConVar {
+        name: "phys_powered_ragdoll_debug",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531D58,
+    },
+    ConVar {
+        name: "phys_show_stats",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B6018,
+    },
+    ConVar {
+        name: "phys_threaded_cloth_bone_update",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B6048,
+    },
+    ConVar {
+        name: "phys_threaded_kinematic_bone_update",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B6038,
+    },
+    ConVar {
+        name: "phys_threaded_transform_update",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B6028,
+    },
+    ConVar {
+        name: "phys_visualize_awake_dynamic_only",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B6338,
+    },
+    ConVar {
+        name: "phys_visualize_awake_unattached_only",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B6348,
+    },
+    ConVar {
+        name: "pred_cloth_smooth_motion",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x23B62F8,
+    },
+    ConVar {
+        name: "props_break_apply_radial_forces",
+        description: None,
+        flags: None,
+        rva: 0x23775A0,
+    },
+    ConVar {
+        name: "props_break_max_pieces_perframe",
+        description: Some(
+            "Maximum prop breakable piece count per frame (-1 = model default)",
+        ),
+        flags: Replicated,
+        rva: 0x2377570,
+    },
+    ConVar {
+        name: "pulse_cursor_infinite_loop_detection_threshold",
+        description: None,
+        flags: None,
+        rva: 0x275D310,
+    },
+    ConVar {
+        name: "pulse_save_execution_history",
+        description: Some(
+            "Keep a history of all instructions run on a per graph basis.",
+        ),
+        flags: None,
+        rva: 0x275D720,
+    },
+    ConVar {
+        name: "pulse_save_execution_history_limit",
+        description: Some(
+            "Keep a history of all instructions run on a per graph basis.",
+        ),
+        flags: None,
+        rva: 0x276FCC0,
+    },
+    ConVar {
+        name: "pwatchent",
+        description: Some(
+            "Entity to watch for prediction system changes.",
+        ),
+        flags: Cheat,
+        rva: 0x249FD28,
+    },
+    ConVar {
+        name: "r_aoproxy_debug",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFC88,
+    },
+    ConVar {
+        name: "r_aoproxy_show",
+        description: Some(
+            "",
+        ),
+        flags: Cheat,
+        rva: 0x2532090,
+    },
+    ConVar {
+        name: "r_cs2_show_icon_editor",
+        description: Some(
+            "CSGO/Icon Editor",
+        ),
+        flags: None,
+        rva: 0x25C3850,
+    },
+    ConVar {
+        name: "r_csgo_bloom_threshold_all_samples",
+        description: Some(
+            "Execute bloom threshold once per sample during downsample (default enabled, higher quality, less bloom aliasing)",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25EFFE8,
+    },
+    ConVar {
+        name: "r_csgo_bloom_threshold_downsample_jimenez",
+        description: Some(
+            "Custom downsample based on Jimenez14, (default enabled, higher quality, decreases bloom aliasing further)",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25EFFF8,
+    },
+    ConVar {
+        name: "r_csgo_cmaa_debug_edges",
+        description: Some(
+            "debug visualize edges",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F02C8,
+    },
+    ConVar {
+        name: "r_csgo_crosshair_debug_tiles",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0418,
+    },
+    ConVar {
+        name: "r_csgo_crosshair_debug_tiles_count_red",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0428,
+    },
+    ConVar {
+        name: "r_csgo_crosshair_tile_size",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0408,
+    },
+    ConVar {
+        name: "r_csgo_cubemap_normalization",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE38,
+    },
+    ConVar {
+        name: "r_csgo_decal_debug",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFCB8,
+    },
+    ConVar {
+        name: "r_csgo_decals_use_msaa",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0318,
+    },
+    ConVar {
+        name: "r_csgo_depth_prepass",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFCC8,
+    },
+    ConVar {
+        name: "r_csgo_depth_prepass_skybox_alpha_tested",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD18,
+    },
+    ConVar {
+        name: "r_csgo_depth_prepass_skybox_large",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD28,
+    },
+    ConVar {
+        name: "r_csgo_depth_prepass_skybox_small",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD38,
+    },
+    ConVar {
+        name: "r_csgo_depth_prepass_viewmodel",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFCF8,
+    },
+    ConVar {
+        name: "r_csgo_directional_lightmaps",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE78,
+    },
+    ConVar {
+        name: "r_csgo_effects_bloom",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE18,
+    },
+    ConVar {
+        name: "r_csgo_effects_bloom_when_smoked",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE28,
+    },
+    ConVar {
+        name: "r_csgo_enable_cubemap_fog",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EFC58,
+    },
+    ConVar {
+        name: "r_csgo_enable_glows",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFDC8,
+    },
+    ConVar {
+        name: "r_csgo_enable_gradient_fog",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EFC68,
+    },
+    ConVar {
+        name: "r_csgo_enable_high_precision_lighting",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE58,
+    },
+    ConVar {
+        name: "r_csgo_enable_tonemapping",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFC38,
+    },
+    ConVar {
+        name: "r_csgo_enable_translucent_screen_space",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFDE8,
+    },
+    ConVar {
+        name: "r_csgo_enable_volume_fog",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EFC48,
+    },
+    ConVar {
+        name: "r_csgo_gpu_culling",
+        description: Some(
+            "CSGO/Graphics/GPU Culling",
+        ),
+        flags: None,
+        rva: 0x25F02D8,
+    },
+    ConVar {
+        name: "r_csgo_gpu_culling_shadows",
+        description: Some(
+            "CSGO/Graphics/GPU Cull Shadow Views",
+        ),
+        flags: None,
+        rva: 0x25F0308,
+    },
+    ConVar {
+        name: "r_csgo_gpu_culling_shadows_min_cascade",
+        description: Some(
+            "If r_csgo_gpu_culling_shadows is true, this defines min cascade for which gpu culling is used",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F06B8,
+    },
+    ConVar {
+        name: "r_csgo_gpu_culling_two_pass",
+        description: Some(
+            "CSGO/Graphics/GPU Culling (Two Pass)",
+        ),
+        flags: None,
+        rva: 0x25F02E8,
+    },
+    ConVar {
+        name: "r_csgo_gpu_debug_draw",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0588,
+    },
+    ConVar {
+        name: "r_csgo_gpu_opt_downsample_depth_using_resolved_depth",
+        description: Some(
+            "use already resolved depth as input to downsample depth layer",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0548,
+    },
+    ConVar {
+        name: "r_csgo_gpu_opt_prepass_characters",
+        description: Some(
+            "only depth prepass nearby characters (see r_csgo_gpu_opt_prepass_characters_cull_threshold to control threshold)",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F04F8,
+    },
+    ConVar {
+        name: "r_csgo_gpu_opt_resolve_depth_for_decals_on_translucent",
+        description: Some(
+            "optimize layers for decals on translucent geo, avoid one resolve and some fullscreen passes",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0538,
+    },
+    ConVar {
+        name: "r_csgo_gpu_opt_resolve_depth_no_characters",
+        description: Some(
+            "remove unused resolve",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F04E8,
+    },
+    ConVar {
+        name: "r_csgo_gpu_opt_use_aoproxy_depth_for_depth_pyramid",
+        description: Some(
+            "if ao proxies enabled, use ao proxy downsampled depth as input to generate the depth pyramid for gpu culling",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0518,
+    },
+    ConVar {
+        name: "r_csgo_gpu_opt_viewmodel_stencil",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0568,
+    },
+    ConVar {
+        name: "r_csgo_gpu_opt_water_refraction_resolve",
+        description: Some(
+            "copy already resolved depth for use by waterrefraction layers, instead of resolving main depth again (avoids msaa samples)",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0528,
+    },
+    ConVar {
+        name: "r_csgo_gpu_optimizations",
+        description: Some(
+            "temporary cvar to control new GPU optimzations (depth resolves, etc)",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F04D8,
+    },
+    ConVar {
+        name: "r_csgo_mboit",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F01F8,
+    },
+    ConVar {
+        name: "r_csgo_mboit_debug",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F0208,
+    },
+    ConVar {
+        name: "r_csgo_mboit_upscale_cs",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F0248,
+    },
+    ConVar {
+        name: "r_csgo_mboit_use_4_moments",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F0238,
+    },
+    ConVar {
+        name: "r_csgo_merge_resolve_with_histogram",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFF38,
+    },
+    ConVar {
+        name: "r_csgo_mixed_resolution_color_slices",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F01C8,
+    },
+    ConVar {
+        name: "r_csgo_mixed_resolution_particles_minmax",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F01E8,
+    },
+    ConVar {
+        name: "r_csgo_mixed_resolution_particles_scale",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F01D8,
+    },
+    ConVar {
+        name: "r_csgo_mouse_trace_coord",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F03A8,
+    },
+    ConVar {
+        name: "r_csgo_msaa_resolve_apply_exposure_scale",
+        description: Some(
+            "0 - before, 1 - after fix for a2c fringing",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0358,
+    },
+    ConVar {
+        name: "r_csgo_no_shader_resolve",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE08,
+    },
+    ConVar {
+        name: "r_csgo_opaquerefract_viewmodel_depthcopy",
+        description: Some(
+            "Copy depth in viewmodel for opaquerefract ",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F00E8,
+    },
+    ConVar {
+        name: "r_csgo_opaquerefract_viewmodel_quality",
+        description: Some(
+            "Opaque refract quality in viewmodel: 0 = no background copy, no depth, 1= background copy, depth if enabled ",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F00F8,
+    },
+    ConVar {
+        name: "r_csgo_outline_glow_scaledenom",
+        description: None,
+        flags: None,
+        rva: 0x25EFDD8,
+    },
+    ConVar {
+        name: "r_csgo_player_occlusion_query",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0598,
+    },
+    ConVar {
+        name: "r_csgo_player_occlusion_query_debug",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F05A8,
+    },
+    ConVar {
+        name: "r_csgo_postprocess_enable",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE48,
+    },
+    ConVar {
+        name: "r_csgo_r11g11b10_dither_mode",
+        description: Some(
+            "0 - disabled, 1 - regular dither noise, 2 - blue noise dither",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0388,
+    },
+    ConVar {
+        name: "r_csgo_readonly_depth_stencil_enable",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFDB8,
+    },
+    ConVar {
+        name: "r_csgo_reconstruct_normals",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F03E8,
+    },
+    ConVar {
+        name: "r_csgo_render_decals",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD78,
+    },
+    ConVar {
+        name: "r_csgo_render_decals_on_translucent",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD98,
+    },
+    ConVar {
+        name: "r_csgo_render_dynamic_objects",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFDF8,
+    },
+    ConVar {
+        name: "r_csgo_render_inferno_decals",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD88,
+    },
+    ConVar {
+        name: "r_csgo_render_opaque",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD48,
+    },
+    ConVar {
+        name: "r_csgo_render_overlays",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD58,
+    },
+    ConVar {
+        name: "r_csgo_render_post_bloom",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EF938,
+    },
+    ConVar {
+        name: "r_csgo_render_post_local_contrast",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFE68,
+    },
+    ConVar {
+        name: "r_csgo_render_translucent",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFDA8,
+    },
+    ConVar {
+        name: "r_csgo_shader_perf_test",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EFF18,
+    },
+    ConVar {
+        name: "r_csgo_shadow_map_allocation_failure_policy",
+        description: Some(
+            "What happens when a shadow map fails allocation? 0 = don't render, 1 = render unshadowed",
+        ),
+        flags: None,
+        rva: 0x25EFEF8,
+    },
+    ConVar {
+        name: "r_csgo_sky_occluder",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFD68,
+    },
+    ConVar {
+        name: "r_csgo_smoke_avoid_flat",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0438,
+    },
+    ConVar {
+        name: "r_csgo_smoke_clip_sniper",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F0448,
+    },
+    ConVar {
+        name: "r_csgo_smoke_fullres_enhance",
+        description: Some(
+            "Enhance edges of smokes to eliminate bad pixels",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0348,
+    },
+    ConVar {
+        name: "r_csgo_smoke_fullres_pass",
+        description: Some(
+            "Does a full res pass to cover holes and artifacts in smoke low res",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0338,
+    },
+    ConVar {
+        name: "r_csgo_smoke_shadow",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F03B8,
+    },
+    ConVar {
+        name: "r_csgo_smoke_upscale_discard_pixels_behind",
+        description: Some(
+            "When upsampling smoke discard pixels behind solid depth to avoid pixelated artifacts",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F03C8,
+    },
+    ConVar {
+        name: "r_csgo_stencil_sniper_zoom",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EFED8,
+    },
+    ConVar {
+        name: "r_csgo_test1",
+        description: None,
+        flags: None,
+        rva: 0x25F03D8,
+    },
+    ConVar {
+        name: "r_csgo_use_compute_bloom",
+        description: Some(
+            "",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25F0578,
+    },
+    ConVar {
+        name: "r_csgo_volume_mboit_optimization",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F0288,
+    },
+    ConVar {
+        name: "r_csgo_water_effects",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFF48,
+    },
+    ConVar {
+        name: "r_csgo_water_refraction",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFF58,
+    },
+    ConVar {
+        name: "r_csgo_water_skybox_depth",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EFF68,
+    },
+    ConVar {
+        name: "r_csgo_world_receives_skybox_csm",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25F05D8,
+    },
+    ConVar {
+        name: "r_dashboard_render_quality",
+        description: None,
+        flags: None,
+        rva: 0x23684E8,
+    },
+    ConVar {
+        name: "r_debug_depth_holes",
+        description: None,
+        flags: Cheat,
+        rva: 0x25EFC98,
+    },
+    ConVar {
+        name: "r_debug_particle_shadows",
+        description: None,
+        flags: Cheat,
+        rva: 0x25F0168,
+    },
+    ConVar {
+        name: "r_debug_precipitation",
+        description: Some(
+            "Show precipitation volumes",
+        ),
+        flags: Cheat,
+        rva: 0x2569320,
+    },
+    ConVar {
+        name: "r_decal_hit_confirmation",
+        description: None,
+        flags: None,
+        rva: 0x23B41A8,
+    },
+    ConVar {
+        name: "r_decals",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B40E0,
+    },
+    ConVar {
+        name: "r_decals_max_triangle_anchored",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B40F0,
+    },
+    ConVar {
+        name: "r_decals_overlap_threshold",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B4140,
+    },
+    ConVar {
+        name: "r_depth_of_field",
+        description: Some(
+            "0 = off, 1 = enabled (high quality, circular bokeh, HDR)",
+        ),
+        flags: DevelopmentOnly,
+        rva: 0x25EFA28,
+    },
+    ConVar {
+        name: "r_drawchickens",
+        description: Some(
+            "Render chickens",
+        ),
+        flags: Cheat,
+        rva: 0x25BE6B8,
+    },
+    ConVar {
+        name: "r_drawcsplayers",
+        description: Some(
+            "Render CS players",
+        ),
+        flags: Cheat,
+        rva: 0x256A440,
+    },
+    ConVar {
+        name: "r_drawdevvisualizers",
+        description: Some(
+            "Render dev visualizers",
+        ),
+        flags: Cheat,
+        rva: 0x2563FC8,
+    },
+    ConVar {
+        name: "r_drawropes",
+        description: None,
+        flags: Cheat,
+        rva: 0x2556D10,
+    },
+    ConVar {
+        name: "r_drawtracers",
+        description: None,
+        flags: Cheat,
+        rva: 0x255B128,
+    },
+    ConVar {
+        name: "r_drawtracers_firstperson",
+        description: Some(
+            "Toggle visibility of first person weapon tracers",
+        ),
+        flags: None,
+        rva: 0x255B138,
+    },
+    ConVar {
+        name: "r_drawviewmodel",
+        description: Some(
+            "Render view model",
+        ),
+        flags: Cheat,
+        rva: 0x2563FA8,
+    },
+    ConVar {
+        name: "r_enable_rigid_animation",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x254FBA0,
+    },
+    ConVar {
+        name: "r_flashlightlockposition",
+        description: None,
+        flags: Cheat,
+        rva: 0x255AA58,
+    },
+    ConVar {
+        name: "r_flashlightvisualizetrace",
+        description: None,
+        flags: Cheat,
+        rva: 0x255AAF8,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25273A0,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B7CF0,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B5078,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x252E8B0,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24C0108,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x252B908,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x256A398,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x256D338,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25C39C8,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x2571EB8,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EFA10,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25B7CD8,
+    },
+    ConVar {
+        name: "r_gpu_debug_draw_freeze",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x25EA388,
+    },
+    ConVar {
+        name: "r_icon_custommaterial_maxres",
+        description: Some(
+            "maxres for custommaterials when rendering icons",
+        ),
+        flags: None,
+        rva: 0x25C3908,
+    },
+    ConVar {
+        name: "r_icon_generate_offline_mips",
+        description: Some(
+            "generate mips via sidecar file for offline",
+        ),
+        flags: None,
+        rva: 0x25C3890,
+    },
+    ConVar {
+        name: "r_icon_generate_runtime_mips",
+        description: Some(
+            "generate mips for runtime",
+        ),
+        flags: None,
+        rva: 0x25C3880,
+    },
+    ConVar {
+        name: "r_icon_image_cache_to_disk",
+        description: Some(
+            "1",
+        ),
+        flags: None,
+        rva: 0x25C38D0,
+    },
+    ConVar {
+        name: "r_icon_max_mip_width",
+        description: Some(
+            "r_icon_max_mip_width",
+        ),
+        flags: None,
+        rva: 0x25C38A0,
+    },
+    ConVar {
+        name: "r_icon_player_equip_gloves_from_loadout",
+        description: Some(
+            "equip gloves on player for icon rendering from loadout, or use default gloves",
+        ),
+        flags: None,
+        rva: 0x25C3918,
+    },
+    ConVar {
+        name: "r_icon_rendering_height",
+        description: Some(
+            "icon rendering height",
+        ),
+        flags: None,
+        rva: 0x25C3870,
+    },
+    ConVar {
+        name: "r_icon_rendering_width",
+        description: Some(
+            "icon rendering width",
+        ),
+        flags: None,
+        rva: 0x25C3860,
+    },
+    ConVar {
+        name: "r_icon_show_timing",
+        description: Some(
+            "show timing in output",
+        ),
+        flags: None,
+        rva: 0x25C38B0,
+    },
+    ConVar {
+        name: "r_icon_use_kv3_camera",
+        description: Some(
+            "use test kv3 data for camera",
+        ),
+        flags: None,
+        rva: 0x25C3928,
+    },
+    ConVar {
+        name: "r_light_flickering_enabled",
+        description: None,
+        flags: Replicated,
+        rva: 0x236AF78,
+    },
+    ConVar {
+        name: "r_particle_shadows_compute",
+        description: None,
+        flags: None,
+        rva: 0x25F0138,
+    },
+    ConVar {
+        name: "r_player_visibility_mode",
+        description: None,
+        flags: None,
+        rva: 0x25EFF98,
+    },
+    ConVar {
+        name: "r_player_visibility_stencil",
+        description: None,
+        flags: None,
+        rva: 0x25EFFB8,
+    },
+    ConVar {
+        name: "r_replay_post_effect",
+        description: None,
+        flags: Cheat,
+        rva: 0x249FC60,
+    },
+    ConVar {
+        name: "r_show_build_info",
+        description: Some(
+            "Build information. Leave this enabled when submitting bug screenshots and videos, please!",
+        ),
+        flags: None,
+        rva: 0x25F0640,
+    },
+    ConVar {
+        name: "r_show_time_info",
+        description: Some(
+            "Show real time, large.",
+        ),
+        flags: None,
+        rva: 0x25F0650,
+    },
+    ConVar {
+        name: "ragdoll_lru_debug_removal",
+        description: None,
+        flags: None,
+        rva: 0x255ED18,
+    },
+    ConVar {
+        name: "ragdoll_move_entity",
+        description: None,
+        flags: None,
+        rva: 0x2531D18,
+    },
+    ConVar {
+        name: "ragdoll_parallel_pose_control",
+        description: None,
+        flags: Replicated,
+        rva: 0x2531D38,
+    },
+    ConVar {
+        name: "ragdoll_resolve_initial_conflict",
+        description: None,
+        flags: None,
+        rva: 0x2531CF8,
+    },
+    ConVar {
+        name: "ragdoll_resolve_separation",
+        description: None,
+        flags: None,
+        rva: 0x2531D08,
+    },
+    ConVar {
+        name: "ragdoll_update_from_weights",
+        description: None,
+        flags: None,
+        rva: 0x2531D28,
+    },
+    ConVar {
+        name: "report_cliententitysim",
+        description: Some(
+            "List all clientside simulations and time - will report and turn itself off.",
+        ),
+        flags: Cheat,
+        rva: 0x2552FE8,
+    },
+    ConVar {
+        name: "report_clientthinklist",
+        description: Some(
+            "List all clientside entities thinking and time - will report and turn itself off.",
+        ),
+        flags: Cheat,
+        rva: 0x2558C48,
+    },
+    ConVar {
+        name: "rr_dumpresponses",
+        description: None,
+        flags: None,
+        rva: 0x2531C90,
+    },
+    ConVar {
+        name: "save_debug_snapshots",
+        description: Some(
+            "Save/Load debug snapshot data",
+        ),
+        flags: Replicated,
+        rva: 0x23B41B8,
+    },
+    ConVar {
+        name: "save_parallel",
+        description: None,
+        flags: Replicated,
+        rva: 0x2543E88,
+    },
+    ConVar {
+        name: "save_spew",
+        description: None,
+        flags: Replicated,
+        rva: 0x2543E68,
+    },
+    ConVar {
+        name: "save_write_kv3",
+        description: Some(
+            "Write the KV3 entity data as a text file in the save directory",
+        ),
+        flags: Replicated,
+        rva: 0x2543E78,
+    },
+    ConVar {
+        name: "saving_enabled",
+        description: None,
+        flags: None,
+        rva: 0x2543EA0,
+    },
+    ConVar {
+        name: "scene_clientflex",
+        description: Some(
+            "Do client side flex animation.",
+        ),
+        flags: Replicated,
+        rva: 0x255EDA0,
+    },
+    ConVar {
+        name: "shatterglass_cleanup",
+        description: None,
+        flags: None,
+        rva: 0x255AC30,
+    },
+    ConVar {
+        name: "shatterglass_cleanup_max",
+        description: None,
+        flags: None,
+        rva: 0x255AC40,
+    },
+    ConVar {
+        name: "shatterglass_debug",
+        description: None,
+        flags: None,
+        rva: 0x255AC20,
+    },
+    ConVar {
+        name: "show_visibility_boxes",
+        description: Some(
+            "Enable or Disable debug display of visibility boxes",
+        ),
+        flags: Cheat,
+        rva: 0x2382F10,
+    },
+    ConVar {
+        name: "sk_autoaim_mode",
+        description: None,
+        flags: None,
+        rva: 0x255B2E8,
+    },
+    ConVar {
+        name: "skeleton_instance_debug_bodygroups",
+        description: Some(
+            "Debug bodygroups",
+        ),
+        flags: None,
+        rva: 0x254FAD0,
+    },
+    ConVar {
+        name: "skeleton_instance_lod_optimization",
+        description: Some(
+            "Compute LOD mask internally like since 2016, i.e. force all LOD groups' bones to compute",
+        ),
+        flags: None,
+        rva: 0x254FBB0,
+    },
+    ConVar {
+        name: "skeleton_instance_scaleset_enable",
+        description: None,
+        flags: None,
+        rva: 0x254FAA0,
+    },
+    ConVar {
+        name: "skeleton_physics_joint_fixup",
+        description: None,
+        flags: None,
+        rva: 0x254FB30,
+    },
+    ConVar {
+        name: "skill",
+        description: Some(
+            "Game skill level.",
+        ),
+        flags: None,
+        rva: 0x23B4370,
+    },
+    ConVar {
+        name: "sky_camera_volume_debug",
+        description: Some(
+            "Draw sky_camera_volume bounds and their target links.",
+        ),
+        flags: Cheat,
+        rva: 0x24BDFC8,
+    },
+    ConVar {
+        name: "slope_drop_enable",
+        description: Some(
+            "Toggles a test dropping the view offset based on the slope",
+        ),
+        flags: Replicated,
+        rva: 0x252B918,
+    },
+    ConVar {
+        name: "smoke_use_noise_texture",
+        description: None,
+        flags: Replicated,
+        rva: 0x24C04C0,
+    },
+    ConVar {
+        name: "smoothstairs",
+        description: Some(
+            "Smooth player eye z coordinate when traversing stairs.",
+        ),
+        flags: Replicated,
+        rva: 0x254A048,
+    },
+    ConVar {
+        name: "snd_disable_radar_visualize",
+        description: None,
+        flags: Replicated,
+        rva: 0x2563AE8,
+    },
+    ConVar {
+        name: "snd_eq_arms_race",
+        description: None,
+        flags: None,
+        rva: 0x25721B0,
+    },
+    ConVar {
+        name: "snd_eq_casual",
+        description: None,
+        flags: None,
+        rva: 0x25721E0,
+    },
+    ConVar {
+        name: "snd_eq_competitive",
+        description: None,
+        flags: None,
+        rva: 0x25721D0,
+    },
+    ConVar {
+        name: "snd_eq_deathmatch",
+        description: None,
+        flags: None,
+        rva: 0x25721C0,
+    },
+    ConVar {
+        name: "snd_eq_spectator",
+        description: None,
+        flags: None,
+        rva: 0x25721F0,
+    },
+    ConVar {
+        name: "snd_eq_warmup",
+        description: None,
+        flags: None,
+        rva: 0x2572200,
+    },
+    ConVar {
+        name: "snd_event_cone_debug",
+        description: None,
+        flags: None,
+        rva: 0x238D610,
+    },
+    ConVar {
+        name: "snd_event_oriented_box_debug",
+        description: None,
+        flags: None,
+        rva: 0x238D5E0,
+    },
+    ConVar {
+        name: "snd_log_empty_event_entities",
+        description: Some(
+            "Logs the sound event entities that have empty names.",
+        ),
+        flags: Cheat,
+        rva: 0x238D5D0,
+    },
+    ConVar {
+        name: "snd_mute_mvp_music_live_players",
+        description: Some(
+            "If set, MVP music is muted if players from both teams are still alive.",
+        ),
+        flags: None,
+        rva: 0x2572430,
+    },
+    ConVar {
+        name: "snd_occlusion_debug",
+        description: None,
+        flags: None,
+        rva: 0x2563928,
+    },
+    ConVar {
+        name: "snd_opvar_set_dome_cluster_steps_per_think",
+        description: None,
+        flags: Replicated,
+        rva: 0x25639C8,
+    },
+    ConVar {
+        name: "snd_opvar_set_point_debug",
+        description: None,
+        flags: None,
+        rva: 0x2563938,
+    },
+    ConVar {
+        name: "snd_report_c4_sounds",
+        description: None,
+        flags: None,
+        rva: 0x256D348,
+    },
+    ConVar {
+        name: "snd_sound_areas_debug",
+        description: None,
+        flags: None,
+        rva: 0x2563A90,
+    },
+    ConVar {
+        name: "snd_steamaudio_dynamicpathing_max_samples",
+        description: None,
+        flags: Replicated,
+        rva: 0x2563968,
+    },
+    ConVar {
+        name: "snd_steamaudio_pathing_enable_caching",
+        description: None,
+        flags: Replicated,
+        rva: 0x2563978,
+    },
+    ConVar {
+        name: "snd_vol_per_game_mode",
+        description: None,
+        flags: None,
+        rva: 0x2572130,
+    },
+    ConVar {
+        name: "sos_debug_emit",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B67C8,
+    },
+    ConVar {
+        name: "sos_use_guid_filter",
+        description: None,
+        flags: Replicated,
+        rva: 0x23B66C0,
+    },
+    ConVar {
+        name: "soundscape_radius_debug",
+        description: Some(
+            "Prints current volume of radius sounds",
+        ),
+        flags: Cheat,
+        rva: 0x2556E40,
+    },
+    ConVar {
+        name: "spec_autodirector",
+        description: Some(
+            "Auto-director chooses best view modes while spectating",
+        ),
+        flags: None,
+        rva: 0x255B370,
+    },
+    ConVar {
+        name: "spec_autodirector_cameraman",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24B5E30,
+    },
+    ConVar {
+        name: "spec_centerchasecam",
+        description: Some(
+            "Looks at the target player's center, instead of his eye position, in chase came mode",
+        ),
+        flags: Archive,
+        rva: 0x254A270,
+    },
+    ConVar {
+        name: "spec_replay_autostart",
+        description: Some(
+            "Auto-start Killer Replay when available",
+        ),
+        flags: None,
+        rva: 0x249FBE0,
+    },
+    ConVar {
+        name: "spec_replay_cache_ragdolls",
+        description: Some(
+            "when set to 0, ragdolls will settle dynamically before and after Killer Replay",
+        ),
+        flags: ClientDll,
+        rva: 0x249FBC0,
+    },
+    ConVar {
+        name: "spec_replay_others_experimental",
+        description: Some(
+            "Replay the last death of the round, if possible. Disabled on official servers by default. Experimental.",
+        ),
+        flags: ClientDll,
+        rva: 0x249FBD0,
+    },
+    ConVar {
+        name: "spec_replay_outline",
+        description: Some(
+            "Enable outline selecting victim in hltv replay: 0 - none; 1 - ouline YOU; 2 - outline YOU, with red ragdoll outline; 3 - normal spectator outlines",
+        ),
+        flags: ClientDll,
+        rva: 0x256A310,
+    },
+    ConVar {
+        name: "spec_replay_review_sound",
+        description: Some(
+            "When set to non-0, a sound effect is played during Killer Replay",
+        ),
+        flags: ClientDll,
+        rva: 0x249FB50,
+    },
+    ConVar {
+        name: "spec_replay_victim_pov",
+        description: Some(
+            "Killer Replay - replay from victim's point of view (1); the default is killer's (0). Experimental.",
+        ),
+        flags: ClientDll,
+        rva: 0x249FBF0,
+    },
+    ConVar {
+        name: "spec_show_xray",
+        description: Some(
+            "If set to 1, you can see player outlines and name IDs through walls - who you can see depends on your team and mode",
+        ),
+        flags: None,
+        rva: 0x256A370,
+    },
+    ConVar {
+        name: "spec_usenumberkeys_nobinds",
+        description: Some(
+            "If set to 1, map voting and spectator view use the raw number keys instead of the weapon binds (slot1, slot2, etc).",
+        ),
+        flags: None,
+        rva: 0x2524900,
+    },
+    ConVar {
+        name: "steam_controller_haptics",
+        description: None,
+        flags: None,
+        rva: 0x25B7FF0,
+    },
+    ConVar {
+        name: "sticky_tooltips",
+        description: Some(
+            "Don't ever hide tooltips. Helpful when debugging complicated tooltip layouts.",
+        ),
+        flags: Hidden,
+        rva: 0x25EF620,
+    },
+    ConVar {
+        name: "sv_accelerate_debug_speed",
+        description: None,
+        flags: None,
+        rva: 0x252B628,
+    },
+    ConVar {
+        name: "sv_accelerate_use_weapon_speed",
+        description: None,
+        flags: None,
+        rva: 0x252B618,
+    },
+    ConVar {
+        name: "sv_allow_approximate_spawns",
+        description: Some(
+            "Test spawn points for occupancy. Fall back to placing players in the nearest empty space instead of overlapping.",
+        ),
+        flags: None,
+        rva: 0x24B5E10,
+    },
+    ConVar {
+        name: "sv_allow_ground_weapon_pickup",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x252E960,
+    },
+    ConVar {
+        name: "sv_allow_switching_weapon_handedness",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x252E970,
+    },
+    ConVar {
+        name: "sv_annotation_limits_max_rounds_per_half",
+        description: Some(
+            "Hard limit on maximum number of rounds (per half) that annotations can be seen in a live match",
+        ),
+        flags: None,
+        rva: 0x24B52E0,
+    },
+    ConVar {
+        name: "sv_autobunnyhopping",
+        description: Some(
+            "Players automatically re-jump while holding jump button",
+        ),
+        flags: None,
+        rva: 0x252B840,
+    },
+    ConVar {
+        name: "sv_autobuyammo",
+        description: Some(
+            "Enable automatic ammo purchase when inside buy zones during buy periods",
+        ),
+        flags: None,
+        rva: 0x2526F30,
+    },
+    ConVar {
+        name: "sv_clantags_enabled",
+        description: Some(
+            "Show players' clan tags in their names.",
+        ),
+        flags: None,
+        rva: 0x252EAB0,
+    },
+    ConVar {
+        name: "sv_clip_penetration_traces_to_players",
+        description: None,
+        flags: Replicated,
+        rva: 0x2526F08,
+    },
+    ConVar {
+        name: "sv_coaching_enabled",
+        description: Some(
+            "Allows spectating and communicating with a team ( 'coach t' or 'coach ct' )",
+        ),
+        flags: None,
+        rva: 0x24B5600,
+    },
+    ConVar {
+        name: "sv_competitive_minspec",
+        description: Some(
+            "Enable to force certain client convars to minimum/maximum values to help prevent competitive advantages.",
+        ),
+        flags: None,
+        rva: 0x24B5E68,
+    },
+    ConVar {
+        name: "sv_compute_per_bot_difficulty",
+        description: Some(
+            "0 = compute all bot difficulties equally, 1 = compute unique bot difficulty for each bot ",
+        ),
+        flags: None,
+        rva: 0x24B5A60,
+    },
+    ConVar {
+        name: "sv_csgo_gpu_culling_skybox",
+        description: None,
+        flags: None,
+        rva: 0x24B5260,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_assert_lagcompensation_error",
+        description: None,
+        flags: None,
+        rva: 0x24C3100,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_force_full_interp",
+        description: None,
+        flags: None,
+        rva: 0x24C3140,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_force_use_target_time",
+        description: None,
+        flags: None,
+        rva: 0x24C3150,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_log",
+        description: None,
+        flags: None,
+        rva: 0x24C30D0,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_log_attack_cmds_only",
+        description: None,
+        flags: None,
+        rva: 0x24C30E0,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_use_full_interp",
+        description: None,
+        flags: None,
+        rva: 0x24C3130,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_verify",
+        description: None,
+        flags: None,
+        rva: 0x24C30F0,
+    },
+    ConVar {
+        name: "sv_csgo_shoot_verify_on_attack_only",
+        description: Some(
+            "Only run lag compensation error check when primary attack goes down.",
+        ),
+        flags: None,
+        rva: 0x24C3120,
+    },
+    ConVar {
+        name: "sv_damage_prediction_allowed",
+        description: None,
+        flags: None,
+        rva: 0x2527308,
+    },
+    ConVar {
+        name: "sv_deadtalk",
+        description: Some(
+            "Dead players can speak (voice, text) to the living",
+        ),
+        flags: None,
+        rva: 0x24B5AB0,
+    },
+    ConVar {
+        name: "sv_dev_damage_use_netvars",
+        description: Some(
+            "Whether we should use network vars (true) or legacy messages (false).",
+        ),
+        flags: None,
+        rva: 0x252E9E8,
+    },
+    ConVar {
+        name: "sv_disable_immunity_alpha",
+        description: Some(
+            "If set, clients won't slam the player model render settings each frame for immunity [mod authors use this]",
+        ),
+        flags: None,
+        rva: 0x24B5AA0,
+    },
+    ConVar {
+        name: "sv_disable_networkable_loadouts",
+        description: None,
+        flags: None,
+        rva: 0x252EA70,
+    },
+    ConVar {
+        name: "sv_disable_observer_interpolation",
+        description: Some(
+            "Disallow interpolating between observer targets on this server.",
+        ),
+        flags: None,
+        rva: 0x24B5140,
+    },
+    ConVar {
+        name: "sv_disable_querycache",
+        description: Some(
+            "debug - disable trace query cache",
+        ),
+        flags: None,
+        rva: 0x255ECC8,
+    },
+    ConVar {
+        name: "sv_disable_teamselect_menu",
+        description: Some(
+            "Disable teamselect menu on clients",
+        ),
+        flags: None,
+        rva: 0x24B5100,
+    },
+    ConVar {
+        name: "sv_disconnected_player_data_hold_time",
+        description: Some(
+            "Duration, in seconds, to hold onto the data of disconnected players, for scoreboard display.",
+        ),
+        flags: None,
+        rva: 0x2526FD0,
+    },
+    ConVar {
+        name: "sv_enablebunnyhopping",
+        description: Some(
+            "Allow jump speed to exceed 1.1x max speed",
+        ),
+        flags: None,
+        rva: 0x252B830,
+    },
+    ConVar {
+        name: "sv_extract_ammo_from_dropped_weapons",
+        description: None,
+        flags: None,
+        rva: 0x252E8C0,
+    },
+    ConVar {
+        name: "sv_fade_player_visibility_farz",
+        description: None,
+        flags: None,
+        rva: 0x24B5250,
+    },
+    ConVar {
+        name: "sv_freeze_camera_enabled",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x24B5270,
+    },
+    ConVar {
+        name: "sv_full_alltalk",
+        description: Some(
+            "Any player (including Spectator team) can speak to any other player",
+        ),
+        flags: None,
+        rva: 0x24B5AC0,
+    },
+    ConVar {
+        name: "sv_gameinstructor_disable",
+        description: Some(
+            "Force all clients to disable their game instructors.",
+        ),
+        flags: None,
+        rva: 0x2556A00,
+    },
+    ConVar {
+        name: "sv_gameinstructor_enable",
+        description: Some(
+            "Force all clients to enable their game instructors.",
+        ),
+        flags: None,
+        rva: 0x25569F0,
+    },
+    ConVar {
+        name: "sv_grenade_collision_sphere",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x24C0148,
+    },
+    ConVar {
+        name: "sv_grenade_trajectory_prac_pipreview",
+        description: Some(
+            "Shows grenade trajectory practice picture-in-picture preview.",
+        ),
+        flags: None,
+        rva: 0x24C0138,
+    },
+    ConVar {
+        name: "sv_invites_only_mainmenu",
+        description: Some(
+            "If turned on, will ignore all invites when user is playing a match",
+        ),
+        flags: None,
+        rva: 0x24B5150,
+    },
+    ConVar {
+        name: "sv_jump_precision_enable",
+        description: Some(
+            "Enable jump precision. Some game modes benefit from being able to turn this off.",
+        ),
+        flags: None,
+        rva: 0x252B728,
+    },
+    ConVar {
+        name: "sv_legacy_jump",
+        description: Some(
+            "Whether or not to use the pre-2026 jump code.",
+        ),
+        flags: None,
+        rva: 0x252B758,
+    },
+    ConVar {
+        name: "sv_matchpause_auto_5v5",
+        description: Some(
+            "When enabled will automatically pause the match at next freeze time if less than 5 players are connected on each team.",
+        ),
+        flags: None,
+        rva: 0x24B54B0,
+    },
+    ConVar {
+        name: "sv_noclipduringpause",
+        description: Some(
+            "If cheats are enabled, then you can noclip with the game paused (for doing screenshots, etc.).",
+        ),
+        flags: None,
+        rva: 0x254A1F8,
+    },
+    ConVar {
+        name: "sv_optimizedmovement",
+        description: None,
+        flags: None,
+        rva: 0x252B820,
+    },
+    ConVar {
+        name: "sv_outofammo_indicator",
+        description: None,
+        flags: None,
+        rva: 0x24B51E0,
+    },
+    ConVar {
+        name: "sv_party_mode",
+        description: Some(
+            "Party!!",
+        ),
+        flags: None,
+        rva: 0x24B5610,
+    },
+    ConVar {
+        name: "sv_quantize_movement_input",
+        description: Some(
+            "Quantize movement input values. Enabling this restricts players from using analog input to move at fractional speeds normally impossible with digital button input.",
+        ),
+        flags: None,
+        rva: 0x252B738,
+    },
+    ConVar {
+        name: "sv_reliableavatardata",
+        description: Some(
+            "Use server overrides for steam avatars",
+        ),
+        flags: None,
+        rva: 0x24B50E0,
+    },
+    ConVar {
+        name: "sv_remapper_loopsoundfix",
+        description: None,
+        flags: Replicated,
+        rva: 0x255E8F0,
+    },
+    ConVar {
+        name: "sv_sellback_enabled",
+        description: Some(
+            "Determines whether players can undo purchases in the buy menu",
+        ),
+        flags: None,
+        rva: 0x2526F50,
+    },
+    ConVar {
+        name: "sv_server_verify_blood_on_player",
+        description: None,
+        flags: None,
+        rva: 0x252B8D8,
+    },
+    ConVar {
+        name: "sv_show_bot_difficulty_in_name",
+        description: Some(
+            "0 = hide bot difficulty in bot name, 1 = show bot difficulty in bot name",
+        ),
+        flags: Replicated,
+        rva: 0x24B5A70,
+    },
+    ConVar {
+        name: "sv_show_move_collisions",
+        description: Some(
+            "Enable this to visualize collisions between player and geometry.",
+        ),
+        flags: None,
+        rva: 0x252B638,
+    },
+    ConVar {
+        name: "sv_show_team_equipment_force_on",
+        description: Some(
+            "Force on if not prohibited",
+        ),
+        flags: None,
+        rva: 0x24B5180,
+    },
+    ConVar {
+        name: "sv_show_team_equipment_prohibit",
+        description: Some(
+            "Determines whether +cl_show_team_equipment is prohibited.",
+        ),
+        flags: None,
+        rva: 0x24B5170,
+    },
+    ConVar {
+        name: "sv_sniper_tracer_mode",
+        description: Some(
+            "Mode for sniper tracers. 0: legacy, 1: hide when more than sv_sniper_tracer_innacuracy inaccurate.",
+        ),
+        flags: Replicated,
+        rva: 0x252E920,
+    },
+    ConVar {
+        name: "sv_spec_use_tournament_content_standards",
+        description: None,
+        flags: None,
+        rva: 0x252B8B8,
+    },
+    ConVar {
+        name: "sv_specnoclip",
+        description: None,
+        flags: None,
+        rva: 0x255E098,
+    },
+    ConVar {
+        name: "sv_strafing_inaccuracy_enabled",
+        description: None,
+        flags: None,
+        rva: 0x24C2DA0,
+    },
+    ConVar {
+        name: "sv_subtick_movement_view_angles",
+        description: Some(
+            "Whether or not subtick view angles are taken into account during movement.",
+        ),
+        flags: None,
+        rva: 0x252B748,
+    },
+    ConVar {
+        name: "sv_suppress_viewpunch",
+        description: None,
+        flags: None,
+        rva: 0x254A058,
+    },
+    ConVar {
+        name: "sv_surf_sounds",
+        description: Some(
+            "Should we try to play sounds for surf?",
+        ),
+        flags: None,
+        rva: 0x252B768,
+    },
+    ConVar {
+        name: "sv_talk_enemy_dead",
+        description: Some(
+            "Dead players can hear all dead enemy communication (voice, chat)",
+        ),
+        flags: None,
+        rva: 0x24B5AD0,
+    },
+    ConVar {
+        name: "sv_talk_enemy_living",
+        description: Some(
+            "Living players can hear all living enemy communication (voice, chat)",
+        ),
+        flags: None,
+        rva: 0x24B5AE0,
+    },
+    ConVar {
+        name: "sv_teamid_overhead",
+        description: Some(
+            "Shows teamID over player's heads.  0 = off, 1 = on",
+        ),
+        flags: None,
+        rva: 0x24B51B0,
+    },
+    ConVar {
+        name: "sv_teamid_overhead_always_prohibit",
+        description: Some(
+            "Determines whether cl_teamid_overhead_always is prohibited.",
+        ),
+        flags: None,
+        rva: 0x24B5160,
+    },
+    ConVar {
+        name: "sv_turbophysics",
+        description: Some(
+            "Turns on turbo physics",
+        ),
+        flags: Replicated,
+        rva: 0x24BDFB8,
+    },
+    ConVar {
+        name: "sv_turning_inaccuracy_enabled",
+        description: None,
+        flags: None,
+        rva: 0x24C2D70,
+    },
+    ConVar {
+        name: "sv_use_playercache",
+        description: Some(
+            "Cache off player bounds for traces.",
+        ),
+        flags: None,
+        rva: 0x252B658,
+    },
+    ConVar {
+        name: "sv_warmup_to_freezetime_delay",
+        description: Some(
+            "Delay between end of warmup and start of match.",
+        ),
+        flags: None,
+        rva: 0x24B50F0,
+    },
+    ConVar {
+        name: "sv_weapon_swap_difficulty_near_hi_pri",
+        description: Some(
+            "0 = Cone searches easily reach past high priority items to swap weapons. 1 = Cone searches are narrowed and require that the weapon is strictly closer. 2 = cone searches are disabled near high priority items",
+        ),
+        flags: None,
+        rva: 0x252BBB0,
+    },
+    ConVar {
+        name: "trigger_fan_debug",
+        description: None,
+        flags: None,
+        rva: 0x238D908,
+    },
+    ConVar {
+        name: "trigger_fan_player_windblock_debug",
+        description: None,
+        flags: None,
+        rva: 0x238D918,
+    },
+    ConVar {
+        name: "ui_leaderboards_top_public_appid",
+        description: Some(
+            "",
+        ),
+        flags: None,
+        rva: 0x25D4328,
+    },
+    ConVar {
+        name: "ui_lobby_draft_enabled",
+        description: None,
+        flags: None,
+        rva: 0x25D4468,
+    },
+    ConVar {
+        name: "ui_party_msg_sound_enabled",
+        description: Some(
+            "When enabled, lobby messages will play a short sound",
+        ),
+        flags: None,
+        rva: 0x25C1A88,
+    },
+    ConVar {
+        name: "ui_render_task_fps",
+        description: None,
+        flags: None,
+        rva: 0x25E5F40,
+    },
+    ConVar {
+        name: "ui_render_task_generate_clips",
+        description: None,
+        flags: None,
+        rva: 0x25E5F60,
+    },
+    ConVar {
+        name: "ui_setting_advertiseforhire_auto",
+        description: Some(
+            "Whether users will automatically advertise for invites (0: off; 1: last; 2: auto)",
+        ),
+        flags: None,
+        rva: 0x25E66D0,
+    },
+    ConVar {
+        name: "update_all_keyframed_in_spatial_partition_update",
+        description: None,
+        flags: None,
+        rva: 0x255A870,
+    },
+    ConVar {
+        name: "viewmodel_presetpos",
+        description: Some(
+            "1:\"Desktop\", 2:\"Classic\" ",
+        ),
+        flags: Archive,
+        rva: 0x2571F00,
+    },
+    ConVar {
+        name: "voice_modenable",
+        description: Some(
+            "Enable/disable voice in this mod.",
+        ),
+        flags: None,
+        rva: 0x2564218,
+    },
+    ConVar {
+        name: "vprof_scope_entity_clientthink",
+        description: Some(
+            "Does nothing whatsoever.",
+        ),
+        flags: Hidden,
+        rva: 0x2558C58,
+    },
+    ConVar {
+        name: "vprof_scope_entity_thinks",
+        description: None,
+        flags: Replicated,
+        rva: 0x2377340,
+    },
+    ConVar {
+        name: "weapon_accuracy_logging",
+        description: None,
+        flags: None,
+        rva: 0x25B7FE0,
+    },
+    ConVar {
+        name: "weapon_accuracy_nospread",
+        description: Some(
+            "Disable weapon inaccuracy spread",
+        ),
+        flags: None,
+        rva: 0x24C2C80,
+    },
+    ConVar {
+        name: "weapon_accuracy_reset_on_deploy",
+        description: Some(
+            "On deploy, forcibly reset weapon accuracy to zero.",
+        ),
+        flags: None,
+        rva: 0x24C2FD0,
+    },
+    ConVar {
+        name: "weapon_accuracy_shotgun_spread_patterns",
+        description: None,
+        flags: None,
+        rva: 0x25B8040,
+    },
+    ConVar {
+        name: "weapon_accuracy_stack_boost_limit",
+        description: Some(
+            "Apply ladder inaccuracy to players boosted by a stack of this many (or more) players",
+        ),
+        flags: None,
+        rva: 0x24C2C60,
+    },
+    ConVar {
+        name: "weapon_all_nametag",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24C2E10,
+    },
+    ConVar {
+        name: "weapon_all_stattrak",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24C2E00,
+    },
+    ConVar {
+        name: "weapon_debug_inaccuracy_only_up",
+        description: Some(
+            "Force weapon inaccuracy to be in exactly the up direction",
+        ),
+        flags: None,
+        rva: 0x25B8020,
+    },
+    ConVar {
+        name: "weapon_debug_max_inaccuracy",
+        description: Some(
+            "Force all shots to have maximum inaccuracy",
+        ),
+        flags: None,
+        rva: 0x25B8010,
+    },
+    ConVar {
+        name: "weapon_debug_spread_show",
+        description: Some(
+            "Draws the current weapon's true inaccuracy + spread radius around the crosshair",
+        ),
+        flags: None,
+        rva: 0x25C16C8,
+    },
+    ConVar {
+        name: "weapon_near_empty_sound",
+        description: None,
+        flags: None,
+        rva: 0x25B8000,
+    },
+    ConVar {
+        name: "weapon_random_stickers",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24C2DF0,
+    },
+    ConVar {
+        name: "weapon_reticle_knife_show",
+        description: Some(
+            "When enabled will show knife reticle on clients. Used for game modes requiring target id display when holding a knife.",
+        ),
+        flags: None,
+        rva: 0x24C2CA0,
+    },
+    ConVar {
+        name: "weapon_skin_force_legacy",
+        description: None,
+        flags: None,
+        rva: 0x24C2E20,
+    },
+    ConVar {
+        name: "weapon_skins",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24C2DD0,
+    },
+    ConVar {
+        name: "weapon_skins_on_default",
+        description: None,
+        flags: DevelopmentOnly,
+        rva: 0x24C2DE0,
+    },
+]
