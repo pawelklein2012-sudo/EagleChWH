@@ -1,0 +1,2047 @@
+
+    ConCommand {
+        name: "+cl_show_team_equipment",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+lookatweapon",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+quickbuyradial",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+quickgrenaderadial",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+quickinv",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+radialradio",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+radialradio2",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+radialradio3",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "+spray_menu",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-cl_show_team_equipment",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-lookatweapon",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-quickbuyradial",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-quickgrenaderadial",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-quickinv",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-radialradio",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-radialradio2",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-radialradio3",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "-spray_menu",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "ShowSteamStatsSessionID",
+        description: Some(
+            "Prints out the game stats session ID's (developer convar must be set to non-zero).",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "annotation_append",
+        description: Some(
+            "Load annotation to a file without clearing existing annotations",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "annotation_clear",
+        description: Some(
+            "Clear all annotation",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "annotation_create",
+        description: Some(
+            "Creates an annotation",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "annotation_delete_previous_node_set",
+        description: Some(
+            "Delete the last node set created",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "annotation_load",
+        description: Some(
+            "Load annotation to a file after first clearing existing annotations",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "annotation_reload",
+        description: Some(
+            "Reload the annotation file",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "annotation_reload_language_file",
+        description: Some(
+            "Creates an annotation",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "annotation_save",
+        description: Some(
+            "Save annotation to a file",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "apply_crosshair_code",
+        description: Some(
+            "Apply a crosshair code to the current crosshair settings.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "autobuy",
+        description: Some(
+            "Attempt to purchase items with the order listed in cl_autobuy",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "bake_bomb_damage_render_visualization",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "bugbug",
+        description: Some(
+            "bugbug",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "buildcubemaps",
+        description: Some(
+            "Build Cubemaps",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "buildsparseshadowtree",
+        description: Some(
+            "Build Sparse Shadow Tree",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "buymenu",
+        description: Some(
+            "Show or hide main buy menu",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cam_command",
+        description: Some(
+            "Tells camera to change modes",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "camera_cut_to_datadriven_camera",
+        description: None,
+        flags: Hidden,
+    },
+    ConCommand {
+        name: "camera_path_add",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "camera_path_clear_all",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "camera_path_delete",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "camera_path_demo",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "camera_path_load",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "camera_path_save",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "camortho",
+        description: Some(
+            "Switch to orthographic camera.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cancelselect",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "capturecubemap",
+        description: Some(
+            "Capture Cubemap",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_anim_eval_stats",
+        description: Some(
+            "Displays stats about how many EvaluatePose calls are unused",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_animgraph_dump_update_list",
+        description: Some(
+            "Displays stats about which animations are updating",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_avatar_convert_png",
+        description: Some(
+            "Converts all rgb avatars in the avatars directory to png",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_avatar_convert_rgb",
+        description: Some(
+            "Converts all png avatars in the avatars directory to rgb",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_axis",
+        description: Some(
+            "Draw an axis\n\tArguments:  x y z pitch yaw roll <lifetime = 10.0> <r g b a>\n",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_box",
+        description: Some(
+            "Draw a bbox\n\tArguments:  minx miny miny maxx maxy maxz <lifetime = 10.0> <r g b a>\n",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_cs_dump_econ_item_stringtable",
+        description: Some(
+            "cl_cs_dump_econ_item_stringtable",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_debugoverlay_cycle_domain",
+        description: Some(
+            "Toggles visibility of the debug overlay system.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_debugoverlay_cycle_state",
+        description: Some(
+            "Toggles visibility of the debug overlay system.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_debugoverlay_dashboard",
+        description: Some(
+            "Makes the debug overlay dashboard visible.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_debugoverlay_hide_imgui",
+        description: Some(
+            "Hides the overlay.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_debugoverlay_toggle",
+        description: Some(
+            "Toggles visibility of the debug overlay system.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_destroy_ragdolls",
+        description: Some(
+            "Destroys all client-side ragdolls",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_dev_decaltrace_blood",
+        description: Some(
+            "Shoot out a decal spray that shoots blood.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_drawcross",
+        description: Some(
+            "Draws a cross at the given location\n\tArguments: x y z",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_drawline",
+        description: Some(
+            "Draws line between two 3D Points.\n\tGreen if no collision\n\tRed is collides with something\n\tArguments: x1 y1 z1 x2 y2 z2",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_dump_projected_texture_count",
+        description: Some(
+            "Print out number of active projected textures",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_dump_response_symbols",
+        description: Some(
+            "print all response symbols to the console",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_dumpentity",
+        description: Some(
+            "Dumps info about an entity",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_dumpsplithacks",
+        description: Some(
+            "Dump split screen workarounds.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_ent_absbox",
+        description: Some(
+            "Displays the total bounding box for the given entity(s) in green.  Some entites will also display entity specific overlays.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_actornames",
+        description: Some(
+            "Displays the entity name for all entities that have ShouldDisplayInActorNames true in code",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_animgraph2_open_graph",
+        description: Some(
+            "Opens the graph and starts live debugging the AG2 graph for a given entity\n\tArguments: entityName\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_animgraph2_record",
+        description: Some(
+            "Starts live debugging & recording the AG2 graph for a given entity\n\tArguments: entityName\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_animgraph_debug",
+        description: Some(
+            "Displays debug draws about the given entity(ies) animgraph\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_attachments",
+        description: Some(
+            "Displays the attachment points on an entity.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_bbox",
+        description: Some(
+            "Displays the movement bounding box for the given entity(ies) in orange.  Some entites will also display entity specific overlays.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_call",
+        description: Some(
+            "ent_call <funcname> <option:entname> calls function on current look target or filtername, checks on ent, then root, then mode, then map scope",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_clear_debug_overlays",
+        description: Some(
+            "Clears all debug overlays",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_find",
+        description: Some(
+            "Find and list all entities with classnames or targetnames that contain the specified substrings.\nFormat: find_ent <substring>\n",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_find_index",
+        description: Some(
+            "Display data for entity matching specified index.\nFormat: find_ent_index <index>\n",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_grab",
+        description: Some(
+            "grabs the object in front of the player. Options: -loose -multiple -toggle",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_hierarchy",
+        description: Some(
+            "Prints the entity hierarchy tree rooted at the specified ent(s)",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_hitbox",
+        description: Some(
+            "Displays the hitboxes for the given entity(ies).\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_joints",
+        description: Some(
+            "Displays the joint names + axes an entity.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_messages",
+        description: Some(
+            "Toggles input/output message display for the selected entity(ies).  The name of the entity will be displayed as well as any messages that it sends or receives.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_name",
+        description: Some(
+            "Displays the entity name",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_picker",
+        description: Some(
+            "Toggles 'picker' mode.  When picker is on, the bounding box, pivot and debugging text is displayed for whatever entity the player is looking at.\n\tArguments:\tfull - enables all debug information",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_pivot",
+        description: Some(
+            "Displays the pivot for the given entity(ies).\n\t(y=up=green, z=forward=blue, x=left=red). \n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_remove",
+        description: Some(
+            "Removes the given entity(s)\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_remove_all",
+        description: Some(
+            "Removes all entities of the specified type\n\tArguments:   \t{entity_name} / {class_name} ",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_scale",
+        description: Some(
+            "Scales entities.\tArguments: <scale factor> <{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}>",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_scenehierarchy",
+        description: Some(
+            "Prints the entity scenenode hierarchy tree rooted at the specified ent(s)",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_script_dump",
+        description: Some(
+            "Dumps the names and values of this entity's script scope to the console\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_select",
+        description: Some(
+            "Select or deselects the given entities(s) for later manipulation\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_setang",
+        description: Some(
+            "Set entity angles",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_ent_setname",
+        description: Some(
+            "Sets the targetname of the given entity(s)\n\tArguments:   \t<new entity name> <{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}>",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_setpos",
+        description: Some(
+            "Move entity to position",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_ent_show_damage",
+        description: Some(
+            "Sets damage display mode.  When on, you will see the amount of damage dealt over the target's head.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_skeleton",
+        description: Some(
+            "Displays the skeleton for the given entity(ies).\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_spew_derived_classes",
+        description: Some(
+            "Prints out all entity classes which inherit from a specified base class",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_ent_text256",
+        description: Some(
+            "Displays text debugging information about the given entity(ies) [within 256 units of the player] on top of the entity (See Overlay Text)\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_text_clear",
+        description: Some(
+            "Hide text debugging information about the given entity(ies) on top of the entity (See Overlay Text)\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_text_filter",
+        description: Some(
+            "Set which ent_text filters you want: ",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_text_radius",
+        description: Some(
+            "Displays text debugging information about the given entity(ies) [near the player] on top of the entity (See Overlay Text)\n\t2 Arguments:   \t<Radius> <{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}>",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_text_sticky_add",
+        description: Some(
+            "Adds to list of names to display text debugging information about the given entity(ies) on top of the entity (See Overlay Text)\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_text_sticky_clear",
+        description: Some(
+            "Clears the list of names to display text debugging information about the given entity(ies) on top of the entity (See Overlay Text)\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_text_sticky_dump",
+        description: Some(
+            "Spews the list of names to display text debugging information about the given entity(ies) on top of the entity (See Overlay Text)\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_text_sticky_remove",
+        description: Some(
+            "Removes from the list of names to display text debugging information about the given entity(ies) on top of the entity (See Overlay Text)\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_ungrab",
+        description: Some(
+            "un-grabs all objects",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_vcollide_wireframe",
+        description: Some(
+            "Displays the interpolated vcollide wireframe pm am entity.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_ent_viewoffset",
+        description: Some(
+            "Displays the eye position for the given entity(ies) in red.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_game_mode_convars",
+        description: Some(
+            "Display the values of the convars for the current game_mode.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_imgui_debug_entity",
+        description: Some(
+            "Shows the entity browser, focused on the entity you specify.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_imgui_set_selection",
+        description: Some(
+            "Sets ImGui selection",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_imgui_set_status_text",
+        description: Some(
+            "Sets ImGui header status text",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_interp",
+        description: Some(
+            "Read the effective client simulation interpolation amount in terms of time.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_mainmenu_hide_blog",
+        description: Some(
+            "Show the news panel and hide blog",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_mainmenu_show_blog",
+        description: Some(
+            "Show the blog and hide news panel",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_matchstats_print_own_data",
+        description: Some(
+            "cl_matchstats_print_own_data RANGENAME",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_particles_dump_effects",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_particles_dumplist",
+        description: Some(
+            "Dump all new particles, optional name substring.",
+        ),
+        flags: Unregistered,
+    },
+    ConCommand {
+        name: "cl_particles_dumpsimlist",
+        description: Some(
+            "Dump all simulating particles, optional name substring.",
+        ),
+        flags: Unregistered,
+    },
+    ConCommand {
+        name: "cl_phys_create_test_character_proxy",
+        description: Some(
+            "Create test character proxy",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_phys_dump_intersection_controller",
+        description: Some(
+            "Dump intersection controller status",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_phys_dump_main_world",
+        description: Some(
+            "Dump physics main world to file",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_phys_dump_memory",
+        description: Some(
+            "Dump memory usage",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_phys_list",
+        description: Some(
+            "List all physics component contents of every entity in the game;\n    -stream [1|0]         initiate|terminate streaming to physics debugger\n    -allents              include non-physical entities\n    -classes              print class names\n    -sdk                  Rubikon-wide memory short status\n    -sdk -struct          Rubikon-wide memory use per struct\n    -sdk -rebuildsvms     Rubikon-wide SVM force rebuild and status\n    -world                current state of the world\n    -world -touch         list body pairs (bodies in contact)\n    -world -save <name>   save world to a file\n    -world -mem           memory dump (separately per game dll)\n    -world -snapshots     Start/Stop dumping snapshots of the world into the current directory\n    -world -agg           current aggregate data registry (loaded resources)\n",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_phys_sleep",
+        description: Some(
+            "Put all physics in all the worlds to sleep",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_phys_wakeup",
+        description: Some(
+            "Wake all physics objects in the Main physics up",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_physics_add_test",
+        description: Some(
+            "add test object",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_physics_highlight_active",
+        description: Some(
+            "Turns on the absbox for all active physics objects.\n  0 : un-highlight.\n",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_physics_remove_test",
+        description: Some(
+            "remove test object",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_physics_report_active",
+        description: Some(
+            "Lists all active physics objects\n  -more : extra info\n",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_pred_track_off",
+        description: Some(
+            "clear field track changes.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_predictioncopy_describe",
+        description: Some(
+            "Describe PredictionMap_t for entindex",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_predictioncopy_print",
+        description: Some(
+            "Print simple description of prediction copy fields for entindex",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_prop_debug",
+        description: Some(
+            "Toggle prop debug mode. If on, props will show colorcoded bounding boxes. Red means ignore all damage. White means respond physically to damage but never break. Green maps health in the range of 100 down to 1.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_querycache_stats",
+        description: Some(
+            "Display status of the query cache (client only)",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_reload_hud",
+        description: Some(
+            "Reloads the hud scale and resets scale and borders",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_removedecals",
+        description: Some(
+            "Remove the decals from the entity under the crosshair.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_report_entities",
+        description: Some(
+            "Lists all entities",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_report_predcopy_overrides",
+        description: Some(
+            "Report prediction copy overrides",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_report_simthinklist",
+        description: Some(
+            "Lists all simulating/thinking entities",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "cl_report_soundpatch",
+        description: Some(
+            "reports client-side sound patch count",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_rr_dump_rules",
+        description: Some(
+            "Print all response rules",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_add_debug_filter",
+        description: Some(
+            "Add a filter to the game debug overlay",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_add_watch",
+        description: Some(
+            "Add a watch to the game debug overlay",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_add_watch_pattern",
+        description: Some(
+            "Add a watch to the game debug overlay",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_attach_debugger",
+        description: Some(
+            "Connect the vscript VM to the script debugger",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_clear_watches",
+        description: Some(
+            "Clear all watches from the game debug overlay",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_debug",
+        description: Some(
+            "Toggle the in-game script debug features",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_dump_all",
+        description: Some(
+            "Dump the state of the VM to the console",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_find",
+        description: Some(
+            "Find a key in the VM ",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_help",
+        description: Some(
+            "Output help for script functions",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_help2",
+        description: Some(
+            "Output help for script functions suitable for auto-completion",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_script_reload",
+        description: Some(
+            "Reload scripts",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_reload_code",
+        description: Some(
+            "Execute a vscript file, replacing existing functions with the functions in the run script",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_reload_entity_code",
+        description: Some(
+            "Execute all of this entity's VScripts, replacing existing functions with the functions in the run scripts",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_remove_debug_filter",
+        description: Some(
+            "Remove a filter from the game debug overlay",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_remove_watch",
+        description: Some(
+            "Remove a watch from the game debug overlay",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_remove_watch_pattern",
+        description: Some(
+            "Remove a watch from the game debug overlay",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_resurrect_unreachable",
+        description: Some(
+            "Use the garbage collector to track down reference cycles",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_trace_disable",
+        description: Some(
+            "Turn off a particular trace output by file or function name",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_trace_disable_all",
+        description: Some(
+            "Turn off all trace output",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_trace_disable_key",
+        description: Some(
+            "Turn off a particular trace output by table/instance",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_trace_enable",
+        description: Some(
+            "Turn on a particular trace output by file or function name",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_trace_enable_all",
+        description: Some(
+            "Turn on all trace output",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_script_trace_enable_key",
+        description: Some(
+            "Turn on a particular trace output by table/instance",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_showents",
+        description: Some(
+            "Dump entity list to console.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_sim_grenade_trajectory",
+        description: Some(
+            "Draw trajectory of the deployed grenade if thrown from this position. Takes an optional parameter for how long the drawn trajectory will last.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_sos_test_get_opvar",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_sos_test_set_opvar",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_soundscape_flush",
+        description: Some(
+            "Flushes the client side soundscapes",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_soundscape_printdebuginfo",
+        description: Some(
+            "print soundscapes",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_ss_origin",
+        description: Some(
+            "print origin in script format",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cl_test_list_entities",
+        description: Some(
+            "test-list entities",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cl_updatevisibility",
+        description: Some(
+            "Updates visibility bits.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cli_ent_attachments",
+        description: Some(
+            "Displays the interpolated attachment points on an entity.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cli_ent_hitbox",
+        description: Some(
+            "Displays the skeleton for the given entity(ies).\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cli_ent_pivot",
+        description: Some(
+            "Displays the interpolated pivot for the given entity(ies).\n\t(y=up=green, z=forward=blue, x=left=red). \n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cli_ent_skeleton",
+        description: Some(
+            "Displays the skeleton for the given entity(ies).\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "cli_ent_vcollide_wireframe",
+        description: Some(
+            "Displays the interpolated vcollide wireframe pm am entity.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "clutch_mode_toggle",
+        description: Some(
+            "Toggle clutch mode convar",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "confirm_abandon_match",
+        description: Some(
+            "Confirm that we wish to abandon match",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "confirm_activate_itemid_now",
+        description: Some(
+            "Confirm item activation by item id",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "confirm_join_friend_session_exit_current",
+        description: Some(
+            "Confirm that we wish to join a friend session, destroying a previous session",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "confirm_join_new_session_exit_current",
+        description: Some(
+            "Confirm that we wish to join a new session, destroying a previous session",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "confirm_join_party_session_exit_current",
+        description: Some(
+            "Confirm that we wish to join a party session, destroying a previous session",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "confirm_watch_friend_session_exit_current",
+        description: Some(
+            "Confirm that we wish to watch a friend session, destroying a previous session",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "convert_steamid",
+        description: Some(
+            "Convert SteamID into multiple formats",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "cs_quit_prompt",
+        description: Some(
+            "Quit the game",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "csgo_download_match",
+        description: Some(
+            "Downloads a match via serial code and starts playback",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "csgo_econ_action_preview",
+        description: Some(
+            "Preview an economy item",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "csgo_watch_friend_session_exit_current",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "debug_purchase_defidx",
+        description: Some(
+            "Purchase an item by defindex",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "demoui",
+        description: Some(
+            "Show/hide demo playback ui",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "dev_send_gc_message",
+        description: Some(
+            "<msgid> Send a blank body message with a given ID to gc for routing tests",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "dev_simulate_gcdown",
+        description: Some(
+            "<state> Turn on/off simulated GC communications failure (GC is down in a way that we know it is down)",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "dlight_debug",
+        description: Some(
+            "Creates a dlight in front of the player",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "dm_togglerandomweapons",
+        description: Some(
+            "Turns random weapons in deathmatch on/off",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "drawoverviewmap",
+        description: Some(
+            "Draws the overview map",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "drawradar",
+        description: Some(
+            "Draws HUD radar",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "dump_entity_report",
+        description: Some(
+            "List all client-side entities in the scene",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "dump_portrait_world_info_with_debug_name_containing",
+        description: None,
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "dump_secondary_scene_worlds",
+        description: Some(
+            "Lists secondary scene worlds and ref counts",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "econ_build_pinboard_images_from_collection_name",
+        description: Some(
+            "Renders and saves images for all models in a collection.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "econ_show_items_with_tag",
+        description: Some(
+            "Lists the item definitions that have a specified tag.",
+        ),
+        flags: ClientDll,
+    },
+    ConCommand {
+        name: "endmatch_votenextmap",
+        description: Some(
+            "Votes for the next map at the end of the match",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "ent_debug_anim",
+        description: Some(
+            "Use the specified entity for animation debugging.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "ent_rbox",
+        description: Some(
+            "Displays the total bounding box for the given entity(s) in green.  Some entites will also display entity specific overlays.\n\tArguments:   \t{entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "error_message_explain_pure",
+        description: Some(
+            "Take user to Steam support article",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "error_message_explain_unsigned",
+        description: Some(
+            "Take user to Steam support article",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "error_message_explain_vac",
+        description: Some(
+            "Take user to Steam support article",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "firstperson",
+        description: Some(
+            "Switch to firstperson camera.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "game_particle_manager_dump_requeue",
+        description: Some(
+            "Dump contents of particle manager requeue",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "game_particle_manager_list_active",
+        description: Some(
+            "Dump counts of active particles",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "gameinstructor_dump_open_lessons",
+        description: Some(
+            "Gives a list of all currently open lessons.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "gameinstructor_dump_run_lesson_counts",
+        description: Some(
+            "Gives a list of lessons that been completed or shown",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "gameinstructor_reload_lessons",
+        description: Some(
+            "Shuts down all open lessons and reloads them from the script file.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "gameinstructor_teach_lesson",
+        description: Some(
+            "Force a specific lesson to be triggered",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "gcmd",
+        description: Some(
+            "Generate a command",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "getpos",
+        description: Some(
+            "dump position and angles to the console",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "getpos_exact",
+        description: Some(
+            "dump origin and angles to the console",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "getposcopy",
+        description: Some(
+            "dump position and angles to the console and clipboard",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "getposcopy_exact",
+        description: Some(
+            "dump origin and angles to the console and clipboard",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "hideoverviewmap",
+        description: Some(
+            "Hides the overview map",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "hideradar",
+        description: Some(
+            "Hides HUD radar",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "host_writeconfig_with_prompt",
+        description: Some(
+            "Write settings if user agrees",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "hud_reloadscheme",
+        description: Some(
+            "Reloads hud layout and animation scripts.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "ic",
+        description: Some(
+            "interp entity count\n",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "import_csgo_config",
+        description: Some(
+            "Imports an existing CS:GO configuration file into CS2",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "impulse",
+        description: Some(
+            "Triggers impulse command",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "invnext",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "invnextselect",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "invprev",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "invprevselect",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "iv_off",
+        description: Some(
+            "Turn off all interpolation variable spew.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "lastinv",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "launch_warmup_map",
+        description: Some(
+            "Launches warmup map",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "localization_quest_item_string_printout",
+        description: Some(
+            "localization_quest_item_string_printout",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "map_enable_portrait_worlds",
+        description: Some(
+            "Enables/disables portrait worlds",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "matchdraft_debug_sendlog",
+        description: Some(
+            "Print debug draft into HTTP log",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "menuselect",
+        description: Some(
+            "menuselect",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "minimap_create",
+        description: Some(
+            "Does a bunch of work to create a minimap",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "mm_queue_draft_show",
+        description: Some(
+            "Display current draft",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "mm_queue_show_stats",
+        description: Some(
+            "Display global server stats",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "model_dump_convert_info",
+        description: Some(
+            "Print model load-time conversion info",
+        ),
+        flags: Unregistered,
+    },
+    ConCommand {
+        name: "panorama_console_reset_size_and_position",
+        description: Some(
+            "Resets the panorama console to its default size and position",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "perfectworld_replenish_funds",
+        description: Some(
+            "Opens Perfect World funds replenishment page for account.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "print_mapgroup",
+        description: Some(
+            "Prints the current mapgroup and the contained maps",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "radio",
+        description: Some(
+            "Opens a radio menu",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "radio1",
+        description: Some(
+            "Opens a radio menu",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "radio2",
+        description: Some(
+            "Opens a radio menu",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "radio3",
+        description: Some(
+            "Opens a radio menu",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "ragdoll_cleanup_all",
+        description: Some(
+            "Cleans up all ragdolls.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "rebuy",
+        description: Some(
+            "Attempt to repurchase items with the order listed in cl_rebuy",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "regenerate_weapon_skins",
+        description: None,
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "reload_store_config",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "restart_in_insecure",
+        description: Some(
+            "Restart in insecure mode",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "restart_in_trusted",
+        description: Some(
+            "Restart in trusted mode",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "restart_in_untrusted",
+        description: Some(
+            "Restart in untrusted mode",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "restart_normal",
+        description: Some(
+            "Restart",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "sellbackall",
+        description: Some(
+            "Attempt to refund all equipment",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "servervoice_clear",
+        description: Some(
+            "servervoice_clear",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "servervoice_dump",
+        description: Some(
+            "servervoice_dump",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "set_server_cvar",
+        description: Some(
+            "Change a server convar if allowed",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "shake_stop",
+        description: Some(
+            "Stops all active screen shakes.\n",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "shake_testpunch",
+        description: Some(
+            "Test a punch-style screen shake.\n",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "show_loadout_toggle",
+        description: Some(
+            "Toggles loadout display",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "show_untrusted_warning_again",
+        description: Some(
+            "Show untrusted warning again",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "slot0",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot1",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot10",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot11",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot12",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot13",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot2",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot3",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot4",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot5",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot6",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot7",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot8",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "slot9",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "snd_cs_duck_reverb",
+        description: Some(
+            "One shot trigger to duck reverb for a few seconds.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "snd_refresh_ui_audio_state",
+        description: Some(
+            "Restores audio DSP state for the UI.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "soundscape_dumpclient",
+        description: Some(
+            "Dumps the client's soundscape data.\n",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "spec_goto",
+        description: Some(
+            "Move the spectator camera to a specific location. `spec_goto x y z pitch yaw`",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "spec_lock_to_current_player",
+        description: Some(
+            "As an observer, lock the spectator target to the currently observed target",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "spec_mode",
+        description: Some(
+            "Set spectator mode",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "spec_next",
+        description: Some(
+            "Spectate next player",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "spec_player",
+        description: Some(
+            "Spectate a player by name or slot",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "spec_pos",
+        description: Some(
+            "dump position and angles to the console",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "spec_prev",
+        description: Some(
+            "Spectate previous player",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "ss_teleport",
+        description: Some(
+            "Teleport other splitscreen player to my location.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "stopsoundscape",
+        description: Some(
+            "Stops all soundscape processing and fades current looping sounds",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "stopwatch",
+        description: Some(
+            "General purpose timer. use 'stopwatch' to toggle or explicitly call 'stopwatch start' and/or 'stopwatch stop'.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "switchhands",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "switchhandsleft",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "switchhandsright",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "teammenu",
+        description: Some(
+            "Show team selection window",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "thirdperson",
+        description: Some(
+            "Switch to thirdperson camera.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "thirdperson_mayamode",
+        description: Some(
+            "Switch to thirdperson Maya-like camera controls.",
+        ),
+        flags: Cheat,
+    },
+    ConCommand {
+        name: "thirdpersonshoulder",
+        description: Some(
+            "Switch to thirdperson-shoulder camera.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "toggleRdrOpt",
+        description: None,
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "toggleradarscale",
+        description: Some(
+            "Toggles the radar scale",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "url_execute",
+        description: Some(
+            "Executes url-based commands, used for incoming commands from url-based launches when the game's already running.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "voice_modenable_toggle",
+        description: Some(
+            "Toggle the voice_modenable convar.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "voice_status_test_toggle",
+        description: Some(
+            "Test voice and status notices",
+        ),
+        flags: DevelopmentOnly,
+    },
+    ConCommand {
+        name: "voice_toggle_open_mic",
+        description: Some(
+            "Toggles between open-mic and push-to-talk",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "workshop_annotation_submit",
+        description: Some(
+            "Submit annotation to workshop. To update an existing submission add its ID number from the workshop URL as a second argument.",
+        ),
+        flags: None,
+    },
+    ConCommand {
+        name: "workshop_item_submit",
+        description: None,
+        flags: None,
+    },
+    ConCommand {
+        name: "workshop_tournament_item_submit",
+        description: None,
+        flags: None,
+    },
+]
