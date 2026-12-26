@@ -1,0 +1,38 @@
+
+    Interface {
+        name: "ClientBugBugServic001_Client",
+        rva: 0x222E190,
+    },
+    Interface {
+        name: "ClientToolsInfo_001",
+        rva: 0x222E160,
+    },
+    Interface {
+        name: "EmptyWorldService001_Client",
+        rva: 0x2211EA0,
+    },
+    Interface {
+        name: "GameClientExports001",
+        rva: 0x222AE08,
+    },
+    Interface {
+        name: "LegacyGameUI001",
+        rva: 0x223C1A0,
+    },
+    Interface {
+        name: "Source2Client002",
+        rva: 0x2558600,
+    },
+    Interface {
+        name: "Source2ClientConfig001",
+        rva: 0x24B5080,
+    },
+    Interface {
+        name: "Source2ClientPrediction001",
+        rva: 0x255E9C0,
+    },
+    Interface {
+        name: "Source2ClientUI001",
+        rva: 0x22392A0,
+    },
+]
