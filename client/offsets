@@ -1,0 +1,10 @@
+{
+    "dwCSGOInput": 0x2574560,
+    "dwGameEntitySystem": 0x2714590,
+    "dwGlobalVars": 0x222AAD0,
+    "dwGlowManager": 0x255B110,
+    "dwLocalPlayerPawn": 0x2239FF0,
+    "dwPrediction": 0x2239E70,
+    "dwViewMatrix": 0x25643D0,
+    "dwViewRender": 0x2564D98,
+}
